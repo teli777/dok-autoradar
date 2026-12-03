@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#07101e"><meta name="description" content="AutoRadar: wyłącznie furgony dostawcze do wielkości Partnera L1, indywidualne portale, polubienia i WhatsApp."><title>AutoRadar 10.1 — Vany, poleasingowe i salony</title><style>
+    :root{color-scheme:dark;--bg:#07101e;--paper:#0e1a2b;--paper2:#142239;--stroke:#27374d;--muted:#9db0c7;--white:#f6f9ff;--mint:#8ff5d5;--mintdeep:#1fb995;--rose:#fb7696;--shadow:0 18px 50px #0003;--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 90% 2%,#183c46 0,transparent 30%),radial-gradient(circle at 2% 25%,#1a2448 0,transparent 35%),var(--bg);color:var(--white);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mint);outline-offset:3px}.container{width:min(1220px,calc(100% - 36px));margin:auto}.topbar{border-bottom:1px solid #ffffff13;padding:18px 0}.toprow{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.02em;font-size:21px}.brandIcon{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#79ebcb,#35a5a2);color:#092531;display:grid;place-items:center;font-size:24px}.brandSmall{display:block;color:var(--muted);font-weight:500;font-size:11px;letter-spacing:.07em;text-transform:uppercase;margin-top:-4px}.rightTop{display:flex;align-items:center;gap:10px}.topStatus{font-size:12px;padding:8px 11px;border:1px solid var(--stroke);border-radius:100px;color:var(--muted)}.hero{padding:48px 0 24px;max-width:810px}.eyebrow{color:var(--mint);font-weight:750;text-transform:uppercase;letter-spacing:.13em;font-size:11px}.hero h1{font-size:clamp(31px,5vw,61px);letter-spacing:-.047em;line-height:1.04;margin:10px 0 15px}.hero h1 em{font-style:normal;color:var(--mint)}.hero p{font-size:clamp(14px,1.5vw,17px);color:#b8c8da;max-width:720px;margin:0}.stats{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0 0}.stat{display:flex;gap:9px;align-items:center;padding:9px 13px;border:1px solid var(--stroke);border-radius:12px;background:#142136a8;color:#b7c8da;font-size:12px}.stat strong{font-size:14px;color:var(--white)}.layout{padding:0 0 60px}.panel{border:1px solid var(--stroke);border-radius:var(--radius);background:#0e1a2ce8;box-shadow:var(--shadow)}.controls{padding:20px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{border:1px solid var(--stroke);color:var(--muted);background:#0c1728;border-radius:10px;padding:11px 14px;font-weight:700;display:flex;gap:7px;align-items:center}.tab[aria-selected="true"]{background:#174f4e;color:#c7fff0;border-color:#347a73}.badgeCount{display:inline-flex;align-items:center;justify-content:center;min-width:21px;height:21px;padding:0 5px;background:#ffffff1b;border-radius:10px;font-size:11px}.filterGrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:11px}.field{display:flex;flex-direction:column;gap:5px}.field label{color:var(--muted);font-size:12px;font-weight:700}.field input,.field select{border:1px solid #34475f;border-radius:10px;background:#101e31;color:var(--white);padding:12px 13px;min-width:0;width:100%}.filterHint{color:var(--muted);font-size:12px;margin:13px 0 0}.secHead{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin:25px 0 13px}.secHead h2{margin:0;font-size:19px;letter-spacing:-.02em}.secHead p{margin:3px 0 0;color:var(--muted);font-size:12px}.smallButton,.ghost,.primary,.like,.mailButton{border-radius:10px;border:1px solid var(--stroke);padding:9px 12px;background:#17273c;color:var(--white);font-weight:700}.smallButton:hover,.ghost:hover,.mailButton:hover{background:#233a53}.primary{border-color:#3cdab3;background:var(--mint);color:#062b2b}.primary:hover{background:#b2ffdf}.ghost{background:transparent}.searchGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.modelCard{border:1px solid var(--stroke);background:linear-gradient(150deg,#16243a 0%,#101b2c 65%);border-radius:16px;padding:18px}.modelHeader{display:flex;gap:12px;align-items:center;justify-content:space-between}.modelGlyph{width:43px;height:43px;background:#224d55;color:#a6fff0;display:grid;place-items:center;border-radius:13px;font-size:22px}.modelCard h3{font-size:18px;margin:0;letter-spacing:-.02em}.modelCard .sub{color:var(--muted);font-size:12px;margin:2px 0 0}.modelTop{display:flex;gap:12px;align-items:center}.portalList{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:17px}.portalItem{display:flex;gap:8px;align-items:center;min-width:0}.openLink{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid #2e445d;border-radius:11px;text-decoration:none;padding:10px 11px;background:#102237;color:#dbeafb;font-weight:650;font-size:13px}.openLink:hover{border-color:#63dab7;background:#163a43}.openLink span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.like{flex:none;width:39px;height:41px;padding:0;font-size:19px;color:#95abc4;background:#102237}.like.on{color:#ff789e;border-color:#8d4669;background:#3d233a}.like:hover{color:#ff789e}.portalNote{color:#8daac4;font-size:11px;margin-top:12px;line-height:1.4}.notice{padding:16px 18px;background:#11333b;border:1px solid #295d62;border-radius:15px;color:#cee5e7;margin-top:15px;font-size:13px}.notice strong{color:#adffe5}.customPanel{padding:20px;margin-top:20px}.customGrid{display:grid;grid-template-columns:1.4fr .7fr .7fr;gap:10px}.customGrid .wide{grid-column:1/-1}.customPanel h2{margin:0 0 4px;font-size:20px}.customPanel p{margin:0 0 17px;color:var(--muted);font-size:13px}.inputLike,.formText,.formSelect{width:100%;border:1px solid #35465f;border-radius:10px;background:#0b182a;padding:12px;color:var(--white)}.formActions{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px;align-items:center}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.resultCard{border:1px solid var(--stroke);border-radius:14px;background:#112033;padding:16px;min-width:0}.resultCard h3{font-size:16px;line-height:1.3;margin:0 0 8px;overflow-wrap:anywhere}.resultCard p{margin:0 0 9px;color:var(--muted);font-size:12px}.resultCard a.actual{color:var(--mint);font-weight:700;font-size:13px;overflow-wrap:anywhere}.pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.pill{border:1px solid var(--stroke);background:#183048;padding:4px 8px;border-radius:100px;font-size:11px;color:#cae4ed}.resultActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.empty{border:1px dashed #3a4c61;border-radius:15px;text-align:center;padding:38px 18px;color:var(--muted);grid-column:1/-1}.empty strong{display:block;color:var(--white);margin:8px 0}.settings{margin-top:22px;padding:20px}.settings h2{font-size:19px;margin:0 0 12px}.settingRow{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.settingRow p{color:var(--muted);font-size:13px;margin:4px 0}.toggle{display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:700}.toggle input{width:20px;height:20px;accent-color:#72e2be}.stepInfo{font-size:13px;color:#afc0d1;margin:16px 0 0}.stepInfo a{color:#8df0cb}.deviceWarning{background:#3b2c1c;border:1px solid #7d5f3b;padding:12px 14px;border-radius:12px;color:#ffdcaa;margin-top:14px;font-size:13px}.toolsRow{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:16px}.toolsRow input[type=file]{display:none}.footer{border-top:1px solid var(--stroke);padding:23px 0 45px;font-size:12px;color:#8399b5}.hidden{display:none!important}.toast{position:fixed;bottom:calc(22px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,25px);opacity:0;transition:all .25s;z-index:40;background:#193e47;max-width:min(520px,calc(100% - 24px));color:#d3fff2;border:1px solid #47a28d;box-shadow:0 12px 35px #0009;border-radius:13px;padding:12px 16px;pointer-events:none;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.toast.error{background:#4b293b;border-color:#d15c85;color:#ffe4ed}.sentState{font-size:12px;color:var(--muted);margin-top:10px}.strong{font-weight:800;color:var(--white)}.muted{color:var(--muted)}
+    @media(min-width:1050px){.searchGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.modelCard{padding:22px}.portalList{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:720px){.container{width:min(100% - 24px,1220px)}.topbar{padding:12px 0}.brand{font-size:18px}.brandIcon{width:39px;height:39px}.topStatus{display:none}.hero{padding:29px 0 18px}.hero h1{font-size:37px}.stats{gap:7px}.stat{font-size:11px;padding:8px 10px}.controls{padding:14px}.tabs{gap:6px}.tab{flex:1;justify-content:center;padding:10px 7px;font-size:12px}.filterGrid{grid-template-columns:1fr 1fr}.filterGrid .searchField{grid-column:1/-1}.searchGrid,.results{grid-template-columns:1fr}.portalList{grid-template-columns:1fr 1fr}.customGrid{grid-template-columns:1fr 1fr}.customGrid .wide,.customGrid .titleField{grid-column:1/-1}.customPanel,.settings{padding:16px}.secHead h2{font-size:18px}}
+    @media(max-width:420px){.portalList{grid-template-columns:1fr}.hero h1{font-size:33px}.tab{font-size:11px}.toprow{gap:5px}.brand{font-size:16px}.smallButton{font-size:12px;padding:8px}.portalItem .like{height:42px}.filterGrid{grid-template-columns:1fr}.filterGrid .searchField{grid-column:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  
+/* Wersja 4: tylko oddzielne portale i wspólna lista zapisanych aut */
+.modeGroup{display:flex;gap:9px;flex-wrap:wrap;margin:13px 0 18px}.modeButton{border:1px solid #3e526c;background:#0b192c;color:#d6e5f7;border-radius:12px;padding:12px 16px;font-weight:750;flex:1}.modeButton[aria-pressed="true"]{background:#a1f5d8;color:#0b2628;border-color:#a1f5d8}
+.comboGrid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}.comboPanel{padding:21px}.comboPanel h2{margin:0 0 7px;font-size:21px}.comboPanel p{color:#bed0e3;font-size:13px;margin:0 0 12px}.comboActions{display:flex;gap:9px;flex-wrap:wrap}.btnLink{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;min-height:44px;border:1px solid #3bdab2;border-radius:11px;background:var(--mint);color:#062b2b;padding:11px 16px;font-weight:850}.btnLink:hover{background:#b4ffe7}.mutedLink{background:transparent;color:var(--white);border-color:#3b5875}.mutedLink:hover{background:#22354b}.comboPill{padding:6px 10px;border:1px solid #3a506b;background:#132338;border-radius:99px;font-size:12px;color:#c6d6e9}.stepBox{background:#13253b;border:1px solid #2c455c;border-radius:13px;padding:13px}.stepBox ol{margin:4px 0 0;padding-left:20px;color:#c4d8eb;font-size:13px}.stepBox li{margin-bottom:6px}
+.sectionIntro{margin:2px 0 14px;color:#b6c9da;font-size:13px}.focusStrip{border:1px solid #3e826d;background:#103a37;border-radius:14px;padding:13px 16px;margin:16px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.focusStrip p{margin:0;color:#d6fff4;font-size:13px}
+.sourceList{list-style:none;padding:0;margin:7px 0 4px}.sourceList li{padding:5px 0;border-bottom:1px solid #ffffff12}.sourceList a{color:#8ff5d5;overflow-wrap:anywhere;font-size:13px;font-weight:700}.cardMeta{font-size:12px;color:#bacad9}.favCard{border-color:#8c446a}.tiny{font-size:12px;color:var(--muted)}.sectionBadge{font-size:12px;color:#b4cadc;padding:4px 9px;background:#20334b;border-radius:99px}.pillLike{background:#3a2035;color:#ff99b4;border-color:#8a4768}
+.noteBox{margin:10px 0 2px;padding:10px 12px;border-radius:12px;background:#2a2238;border:1px solid #5d4475}.noteBox .noteText{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:var(--white)}.noteBox .noteHead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:#d9c3f0;font-weight:700}.noteBox textarea{width:100%;box-sizing:border-box;min-height:84px;margin-top:6px;padding:9px 10px;border-radius:10px;border:1px solid #5d4475;background:#120d1c;color:var(--white);resize:vertical}.noteBox .noteBtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.noteAdd{margin-top:10px}.notePill{background:#2a2238;color:#e2ccf7;border-color:#5d4475}
+.footerGrid{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}.saveBadge{color:#bbfce5;font-weight:650}.countBig{font-size:30px;font-weight:850;color:#abffe9;line-height:1}
+@media(max-width:820px){.comboGrid{grid-template-columns:1fr}}@media(max-width:650px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs .tab{min-height:46px}.comboPanel{padding:15px}.focusStrip .primary{width:100%}.comboActions .btnLink,.comboActions button{width:100%}.resultActions .mailButton{flex:1}.resultCard{padding:15px}}@media(max-width:390px){.tabs{gap:5px}.tab{font-size:11px}.hero h1{font-size:30px}}
+
+.recentSummary{padding:18px;margin:15px 0;background:linear-gradient(135deg,#153342,#142139)}
+.recentSummaryTop{display:flex;align-items:flex-start;gap:11px}.recentSummaryTop strong{display:block;font-size:17px}
+.recentSummaryTop p{font-size:13px;color:var(--muted);margin:4px 0 8px}
+.reviewDot{width:13px;height:13px;flex:0 0 13px;border-radius:50%;margin-top:6px;background:#e0bb78;box-shadow:0 0 0 5px #e0bb7821}
+.recentSummary .tiny{font-size:12px;line-height:1.5;color:#a7bfd2;margin:0}
+.recentPortalGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.recentPortals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+.recentPortals .openLink{font-size:12px}.recentDirectLinks{display:grid;gap:8px;margin:14px 0}
+.empty24{background:#14243b}.empty24 strong{display:block;margin-bottom:7px;font-size:15px}
+.empty24 p{color:var(--muted);font-size:13px;margin:0}
+.checkLine{display:flex;align-items:flex-start;gap:10px;color:var(--white)!important;font-size:13px!important;padding-top:10px}
+.checkLine input{accent-color:var(--mintdeep);width:19px;height:19px;margin:0;flex-shrink:0}
+@media(max-width:720px){.recentPortalGrid{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.tab{font-size:11px;padding:10px 4px;white-space:nowrap;gap:3px}.recentPortals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.recentPortals{grid-template-columns:1fr}.tab{font-size:10px}}
+
+/* V6: sprawdzone konkretne ogłoszenia */
+.verifiedSummary{padding:19px 21px;margin:14px 0 15px;display:grid;gap:7px}
+.verifiedSummary strong{font-size:16px;color:#b8f6e1}
+.verifiedSummary p{margin:0;color:var(--muted);font-size:12px}
+.verifiedCard{background:linear-gradient(145deg,#15313b,#112033 60%);border-color:#327567}
+.verifiedCard .cardNote{color:#bdcfe0;font-size:12px;line-height:1.5;margin:10px 0}
+.verifiedCard .cardVerification{font-size:11px;color:#9fddb9}
+.verifiedCard .resultActions .primary{flex:1}
+.verifiedCard .resultActions .mailButton{font-size:12px}
+.verifiedBadge{background:#174a42;border-color:#3e8a74;color:#baffdd}
+@media(max-width:720px){.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.tab{white-space:normal;min-height:43px;line-height:1.15;gap:4px;font-size:11px}.verifiedSummary{padding:14px 15px}}
+.familyHeading{grid-column:1/-1;margin:12px 0 2px;font-size:20px;color:#c0f7e9;letter-spacing:-.02em}.searchGrid:has(.familyHeading) .familyHeading:first-child{margin-top:0}@media(max-width:720px){.familyHeading{font-size:18px}}
+
+/* AutoRadar 8: przejrzysty dział aut poleasingowych */
+.leaseControls{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin:0 0 16px}.leaseControls label{font-size:13px;color:var(--muted);font-weight:700}.leaseControls select{width:min(400px,100%)}
+.leaseGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.leaseCard{border:1px solid var(--stroke);border-radius:16px;padding:18px;background:linear-gradient(140deg,#182b3c,#101d31);min-width:0;display:flex;flex-direction:column;gap:9px}.leaseTop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:7px}.leaseCard h3{font-size:17px;line-height:1.3;margin:0;overflow-wrap:anywhere}.leaseCard p{color:#b9ccdf;margin:0;font-size:13px}.leaseCard .leaseHint{color:#e7c69e;font-size:12px}.leaseCard .pills{margin:0}.leaseActions{margin-top:auto;padding-top:9px}.leaseActions .openLink{width:100%;justify-content:center;text-align:center;color:#b9ffe6;font-size:14px}.leaseBadge{border:1px solid #6a647b;border-radius:999px;font-size:10px;letter-spacing:.04em;font-weight:850;white-space:nowrap;padding:4px 8px;color:#e0d8f6}.leaseBadge.b2b{background:#492c38;border-color:#8e5367;color:#ffd0de}.leaseBadge.public{background:#214c48;border-color:#467f75;color:#ccf8ed}.leaseSafety{margin-top:18px}
+@media(max-width:720px){.leaseGrid{grid-template-columns:1fr}.leaseControls select{flex:1 1 250px}.leaseCard{padding:15px}.tabs .tab{flex:1 1 28%}}
+@media(max-width:420px){.tabs .tab{flex:1 1 40%}}
+
+/* AutoRadar 10: salony z arkusza oraz jasny status weryfikacji */
+.dealerStatus{font-size:11px;color:#d1f7e9;font-weight:800;background:#16443f;border:1px solid #35776f;border-radius:99px;padding:4px 8px;display:inline-block}
+.dealerStatus.pending{color:#ffe0ba;background:#483422;border-color:#806044}
+.dealerContact{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:5px}
+.dealerContact a{display:inline-flex;align-items:center;justify-content:center;border:1px solid #345267;background:#112a3c;border-radius:9px;padding:9px 12px;text-decoration:none;color:#d2fff1;font-weight:700;font-size:13px}
+.dealerContact a:hover{background:#205161}
+.dealerMeta{color:#aec2d7;font-size:12px}
+.dealerFoot{font-size:11px;color:#8eabbc;margin-top:auto}
+.issueList{margin:6px 0 4px;padding-left:18px;color:#ffd9a8;font-size:12px}.issueList li{margin-bottom:3px}
+.okBadge{background:#174a42;border-color:#3e8a74;color:#baffdd}.badBadge{background:#4a3320;border-color:#9a6b3c;color:#ffd9a8}
+.recentPortals.wideLinks{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin:0 0 6px}
+.agedNote{color:#e7c69e!important}
+.pillWarn{background:#4a3320;border-color:#9a6b3c;color:#ffd9a8}
+.checkedAge{color:#c9d8e6!important}
+@media(max-width:480px){.dealerContact{flex-direction:column;align-items:stretch}.dealerContact a{text-align:center}}
+
+/* AutoRadar 10.1: jedna baza aut zamiast zakładek Sprawdzone / Samochody / Polubione */
+.baseInfo{padding:15px 18px;margin:0 0 14px;display:grid;gap:6px;background:linear-gradient(135deg,#153342,#142139)}
+.baseInfo p{margin:0;font-size:13px;color:#c4d6e6}.baseInfo .tiny{color:#a7bfd2}
+.sendBar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;margin:0 0 14px;border-color:#8c446a;background:linear-gradient(135deg,#2c1d33,#142139)}
+.sendBar strong{font-size:16px;color:#ffd0de}.sendBar p{margin:3px 0 0}
+.baseBar{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.chipRow{display:flex;gap:7px;flex-wrap:wrap}
+.chip{border:1px solid #3e526c;background:#0b192c;color:#d6e5f7;border-radius:99px;padding:8px 12px;font-weight:750;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.chip:hover{background:#17273c}.chip[aria-pressed="true"]{background:#a1f5d8;color:#0b2628;border-color:#a1f5d8}.chip[aria-pressed="true"] .badgeCount{background:#0b262826}
+.sortBox{display:flex;flex-direction:column;gap:5px}.sortBox label{color:var(--muted);font-size:12px;font-weight:700}.sortBox select{min-width:220px}
+#addPanel{margin:0 0 16px}#addPanel>summary{cursor:pointer;font-weight:850;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:10px}#addPanel>summary::-webkit-details-marker{display:none}#addPanel>summary::after{content:'▾';color:var(--muted)}#addPanel[open]>summary{margin-bottom:12px}#addPanel[open]>summary::after{content:'▴'}
+.likeBtn{border-radius:10px;border:1px solid #8d4669;background:#2a1a2c;color:#ffb3c8;padding:9px 13px;font-weight:800}.likeBtn:hover{background:#3d233a}.likeBtn[aria-pressed="true"]{background:#ff789e;color:#2b0b16;border-color:#ff789e}
+.carCard.checkCard{border-style:dashed}
+.hiddenPanel{padding:14px 18px;margin-top:16px}.hiddenPanel>summary{cursor:pointer;font-weight:750;color:var(--muted)}.hiddenRow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #ffffff12;font-size:13px}.hiddenRow span{overflow-wrap:anywhere}
+.flash{box-shadow:0 0 0 3px var(--mint)!important;transition:box-shadow .3s}
+@media(max-width:720px){.sortBox{width:100%}.sortBox select{min-width:0;width:100%}.sendBar .comboActions{width:100%}.chip{font-size:12px;padding:7px 10px}}
+/* „Nowe 24h” jako filtr bazy + panel linków od najnowszych */
+.newBadge{background:#3a2f12;border-color:#a3843f;color:#ffe3a3}
+.newestPanel{padding:14px 18px;margin-top:16px}.newestPanel>summary{cursor:pointer;font-weight:850;font-size:16px}.newestPanel[open]>summary{margin-bottom:10px}.newestPanel .tiny{margin:4px 0 10px}
+.newestHead{font-size:15px;margin:18px 0 2px}
+@media(max-width:720px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Zaznaczanie kilku aut: pasek na dole z WhatsAppem (wybór odbiorcy) i trasą w Mapach Google */
+.carHead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.carHead h3{flex:1;min-width:0}
+.pick{display:inline-flex;gap:6px;align-items:center;white-space:nowrap;font-size:12px;font-weight:800;color:#cfe9f0;cursor:pointer;border:1px solid #3a5873;border-radius:9px;padding:6px 9px;background:#0f2034;flex:none}
+.pick input{width:18px;height:18px;margin:0;accent-color:var(--mintdeep)}
+.carCard.selCard{border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}.carCard.selCard .pick{background:#174f4e;border-color:#347a73;color:#c7fff0}
+.listTools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.listTools .sectionIntro{margin:0;flex:1 1 260px}.selHint{margin:6px 0 12px}
+.selBar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom));width:min(1220px,calc(100% - 20px));z-index:30;background:#0f2a2f;border:1px solid #3e826d;border-radius:16px;box-shadow:0 14px 40px #000b;padding:11px 14px;display:grid;gap:8px}
+.selTop{display:flex;justify-content:space-between;align-items:center;gap:10px}.selTop strong{font-size:15px;color:#c7fff0}.selIcons{display:flex;gap:6px}
+.selActions{display:flex;gap:8px;flex-wrap:wrap}.selActions .btnLink{flex:1 1 220px;min-height:42px;padding:9px 13px}
+.btnLink.disabled{opacity:.5}
+.selRouteRow{display:flex;align-items:center;gap:8px;min-width:0}.selRouteRow .tiny{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#bfe3d8}
+.linkButton{border:0;background:none;color:var(--mint);text-decoration:underline;font-weight:750;font-size:12px;padding:4px 2px;flex:none}
+.selSettings{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}.selSettings label[for=routeStart]{grid-column:1/-1;font-size:12px;color:var(--muted);font-weight:700}.selSettings .checkLine{padding-top:0}.selSettings .tiny{grid-column:1/-1}
+body.hasSel{padding-bottom:var(--selPad,180px)}body.hasSel .toast{bottom:calc(var(--selPad,180px) + env(safe-area-inset-bottom))}
+@media(max-width:720px){.selBar{padding:10px}.selActions .btnLink{flex:1 1 40%;font-size:13px;padding:9px 8px}.selSettings{grid-template-columns:1fr}}
+</style></head><body>
+
+<header class="topbar"><div class="container toprow"><div class="brand"><div class="brandIcon" aria-hidden="true">🚐</div><div>AutoRadar <span class="brandSmall">Dostawcze + salony · v10.1</span></div></div><div class="rightTop"><span class="topStatus">📍 Cała Polska</span><button id="shareApp" class="smallButton" type="button">Udostępnij</button></div></div></header>
+<main class="container layout">
+<section class="hero"><div class="eyebrow">AutoRadar 10 · furgony, poleasingowe i salony</div><h1><em>Wszystkie portale.</em><br>Jedna baza aut.</h1><p>Tylko furgony dostawcze: Fiorino, Nemo, Bipper oraz krótkie L1 Partner, Berlingo, Combo, Doblò, ProAce City, Kangoo i Citan. Bez osobowych Qubo i bez wydłużonych XL / Maxi / L2 / Extra Long. Każdy portal otwierasz osobno. Są też aukcje poleasingowe i baza salonów z przesłanego arkusza.</p><div class="stats"><span class="stat">💰 <strong>28–33 tys. zł</strong></span><span class="stat">📍 <strong>Cała Polska</strong></span><span class="stat">🚙 <strong>10 modeli</strong></span><span class="stat">🌐 <strong>70 wyszukiwań</strong></span><span class="stat">🏷️ <strong>11 źródeł poleasingowych</strong></span><span class="stat">🏪 <strong>10 salonów i komisów</strong></span><span class="stat">🚐 <strong id="baseStat">0</strong> aut w bazie</span><span class="stat">❤️ <strong id="favStat">0</strong> polubionych</span></div></section>
+<section class="panel controls" aria-label="Filtry i widoki">
+<div class="tabs" role="tablist" aria-label="Wybierz widok"><button class="tab" type="button" role="tab" data-view="base" aria-controls="viewBase" aria-selected="true">🚐 Baza aut <span class="badgeCount" id="baseCount">0</span></button><button class="tab" type="button" role="tab" data-view="search" aria-controls="viewSearch" aria-selected="false">🔎 Portale</button><button class="tab" type="button" role="tab" data-view="leasing" aria-controls="viewLeasing" aria-selected="false">🏷️ Poleasingowe</button><button class="tab" type="button" role="tab" data-view="dealers" aria-controls="viewDealers" aria-selected="false">🏪 Salony i komisy</button></div>
+<div class="filterGrid" id="filters"><div class="field searchField"><label for="modelFilter">Model samochodu</label><select id="modelFilter"><option value="all">Wszystkie 10 modeli dostawczych</option><optgroup label="Małe furgony"><option value="fiorino">Fiat Fiorino Cargo</option><option value="nemo">Citroën Nemo Van</option><option value="bipper">Peugeot Bipper Van</option></optgroup><optgroup label="Kompaktowe furgony — tylko L1"><option value="partner">Peugeot Partner Furgon</option><option value="berlingo">Citroën Berlingo Van</option><option value="combo">Opel Combo Cargo</option><option value="doblo">Fiat Doblò Cargo</option><option value="proacecity">Toyota ProAce City Van</option><option value="kangoo">Renault Kangoo Van (krótki)</option><option value="citan">Mercedes-Benz Citan Furgon (krótki)</option></optgroup></select></div><div class="field hidden"><label for="regionFilter">Gdzie szukać</label><select id="regionFilter"><option value="all">Cała Polska</option></select></div><div class="field"><label for="timeMode">Kiedy dodane</label><select id="timeMode"><option value="all">Wszystkie oferty</option><option value="today">Najnowsze na górze</option></select></div></div>
+<div class="modeGroup" role="group" aria-label="Tryb wyszukiwania"><button type="button" class="modeButton" id="allModeBtn" aria-pressed="true">📚 Wszystkie oferty</button><button type="button" class="modeButton" id="todayModeBtn" aria-pressed="false">⚡ Najnowsze — od nowych ogłoszeń</button></div>
+<div class="tiny" id="filterHint">Każdy przycisk otwiera bezpośrednio wybrany portal. W trybie Dzisiejsze ustaw datę dodania w portalu, jeśli jest dostępna.</div></section>
+<section id="viewSearch"><div class="secHead"><div><h2>🔎 Wybierz portal — wyłącznie vany</h2><p>Każdy link otwiera tylko jeden portal, nigdy wspólne wyniki Google. Gdy znajdziesz auto, skopiuj link ogłoszenia i dodaj je do „Bazy aut”. Auta znalezione przy skanie portali już tam są.</p></div></div><div class="notice" style="margin:0 0 17px"><strong>Jakie samochody?</strong> 🚐 Małe: Fiorino / Nemo / Bipper (około 3,96 m). 🚚 Kompaktowe: Partner / Berlingo / Combo Cargo / Doblò Cargo / ProAce City (krótkie około 4,4 m), Kangoo Van i Citan Furgon (zależnie od generacji około 4,3–4,5 m). W starszych rocznikach Doblò i Combo nie zawsze dzielą konstrukcję z Partnerem, ale należą do tej klasy wielkości.<br><strong>Nie szukamy:</strong> osobowych Qubo, Rifter, Berlingo Multispace, Combo Life, ProAce City Verso ani długich L2 / XL / Long / Maxi. Nie szukamy większych Expert, Jumpy, Scudo, Vivaro, Trafic.</div><div class="notice" style="margin:0 0 17px"><strong>Wymiary Kangoo i Citana:</strong> najnowsze Kangoo Van L1 ma około 4,49 m, a Citan Furgon 4,50 m — są o około 8–10 cm dłuższe od ProAce City Standard (4,40 m). Starszy Citan Furgon „Długi” (do 2021 r.) ma 4,32 m i jest dopuszczalny; wariant „Ekstra Długi” 4,71 m odpada. Szukaj wyłącznie krótkich furgonów, nie osobowych Kangoo/Citan Tourer.</div><p class="sectionIntro" id="countInfo"></p><div class="searchGrid" id="searchCards"></div><div class="focusStrip"><p>❤️ Znalazłeś auto na którymś portalu? Skopiuj link ogłoszenia i dodaj je do „Bazy aut”. Polubione (♥) wyślesz razem WhatsAppem.</p><button type="button" class="primary" data-go-custom>➕ Dodaj znalezione auto</button></div><div class="notice"><strong>Ważne:</strong> wybieraj wyłącznie furgon / blaszak z paką, krótka wersja L1 / M / Standard. Odrzucaj osobowe, 5–7 miejsc oraz wydłużone L2, XL, Maxi i Extra Long. Część adresów uwzględnia cenę i region, lecz portale nie gwarantują filtrów nadwozia i długości. Potwierdź je na stronie ogłoszenia.</div></section>
+<section id="viewLeasing" class="hidden" aria-label="Portale aut poleasingowych i aukcji pojazdów dostawczych">
+  <div class="secHead"><div><h2>🏷️ Samochody poleasingowe — każdy portal osobno</h2>
+  <p>Bez zbiorczej wyszukiwarki. Kliknij platformę i ustaw jej filtry: van / furgon, Fiat Fiorino, Nemo, Bipper lub krótki Partner / Berlingo / Combo / Doblò / ProAce City / Kangoo Van / Citan Furgon.</p></div></div>
+  <div class="notice" style="margin:0 0 16px"><strong>Twoje kryteria:</strong> 28 000–33 000 zł <strong>łącznie z VAT i opłatami</strong>, cała Polska (odległość bez znaczenia), bezwypadkowe wg sprzedawcy, jak najmłodszy rocznik, tylko dostawcze L1 (bez osobowych, XL/Maxi/L2/Extra Long). <strong>Uwaga:</strong> na aukcjach cena wywoławcza / bieżąca może wzrosnąć, nie obejmować prowizji i nie być ceną brutto. Link do platformy nie potwierdza dostępności pojazdu spełniającego te warunki.</div>
+  <div class="leaseControls"><label for="leaseBuyer">Dostęp dla kupującego</label><select id="leaseBuyer" class="formSelect" aria-label="Pokaż platformy dostępne dla wybranego rodzaju kupującego"><option value="all">Wszystkie platformy</option><option value="private">Dla osoby prywatnej (również z ograniczeniami)</option><option value="business">Dla firmy (w tym aukcje B2B)</option></select><span class="tiny" id="leaseCount">11 źródeł</span></div>
+  <div class="leaseGrid" id="leasingCards"></div>
+  <div class="focusStrip"><p>❤️ Trafiłeś na ciekawy samochód na aukcji? Skopiuj <strong>link do konkretnej licytacji</strong>, a nie do strony głównej. Dodaj auto, polub i wyślij WhatsAppem razem z innymi.</p><button type="button" class="primary" data-go-custom>➕ Dodaj auto z aukcji</button></div>
+  <div class="notice leaseSafety"><strong>Kontrola przed zakupem:</strong> sprawdź VIN i historię w CEPiK, protokół rzeczoznawcy, pomiary lakieru, dokumentację szkód, realny przebieg, formę VAT oraz prowizję i warunki zwrotu. „Poleasingowy” nie znaczy automatycznie „bezwypadkowy”. Nie bierz udziału w licytacji, dopóki nie znasz całkowitego kosztu.</div>
+</section>
+<section id="viewDealers" class="hidden" aria-label="Salony i komisy dostawczych z arkusza użytkownika">
+<div class="secHead"><div><h2>🏪 Salony i komisy — z przesłanego arkusza</h2><p>Osobne kontakty do sprzedawców i strony ofert. Wpis na tej liście <strong>nie oznacza</strong>, że aktualnie mają auto spełniające wymagania.</p></div></div>
+<div class="notice" style="margin:0 0 16px"><strong>Zakres:</strong> dostawcze furgony do rozmiaru Partnera L1, 28–33 tys. zł brutto, bezwypadkowość deklarowana przez sprzedawcę, cała Polska — odległość nie ma znaczenia. Domyślnie widać wszystkie firmy z arkusza; filtrem możesz zawęzić do Śląska.<br><strong>Aktualność:</strong> zweryfikowana może być strona sprzedawcy, ale nie konkretna oferta magazynowa. Nie myl tych statusów.</div>
+<div class="leaseControls"><label for="dealerScope">Pokaż</label>
+<select class="formSelect" id="dealerScope"><option value="all">Wszystkie z arkusza (cała Polska)</option><option value="near">Śląskie + źródła online</option><option value="local">Tylko Śląskie</option></select>
+<span class="tiny" id="dealerCount">0 miejsc</span></div>
+<div class="leaseGrid" id="dealerCards"></div>
+<div class="focusStrip"><p>Jeśli salon ma konkretny samochód, otwórz jego <strong>bezpośrednie ogłoszenie</strong> i dodaj adres do „Bazy aut”. Użytkownicy mogą polubić i przesłać Ci kilka ofert jednym WhatsAppem.</p><button type="button" class="primary" data-go-custom>➕ Dodaj auto od dealera</button></div>
+<div class="notice"><strong>Sprawdzanie nowych ofert:</strong> ta lokalna wersja HTML nie ma automatycznego dostępu do stanów magazynowych salonów ani aukcji przy każdym otwarciu. Automatyczna aktualizacja wymaga hostowanej usługi pobierającej oferty. Dlatego nie wyświetlamy pozornych wyników „z dziś”.</div>
+</section>
+<section id="viewBase" class="hidden"><div class="secHead"><div><h2>🚐 Baza aut — wszystko w jednym miejscu</h2><p>Jedna lista konkretnych aut: znalezione przy skanie portali i dodane przez Ciebie. Zamiast osobnych zakładek „Nowe 24h”, „Sprawdzone”, „Samochody” i „Polubione” są filtry poniżej. ♥ oznacza auto do wysłania.</p></div></div>
+<div class="panel baseInfo"><p id="baseChecked"></p><p class="tiny">Przy każdym aucie potwierdź u sprzedawcy: krótką wersję L1, czy auto jest nadal dostępne i — przy fakturze VAT — czy cena jest brutto. „Bezwypadkowy” to deklaracja sprzedawcy, nie niezależna weryfikacja. Data wystawienia pochodzi z portalu; przy odnowionych ogłoszeniach może to być data ponownego wystawienia.</p></div>
+<div class="panel sendBar"><div><strong>❤️ Polubione: <span id="favOfferCount">0</span></strong><p class="tiny" id="batchInfo">Wiadomość otworzy się w WhatsApp. Trzeba jeszcze nacisnąć Wyślij.</p></div><div class="comboActions"><a class="btnLink" id="whatsAll" href="https://wa.me/48604091180" target="_blank" rel="noopener noreferrer">🟢 WYŚLIJ POLUBIONE NA 604 091 180</a><button class="smallButton" id="selFavs" type="button">☑ Zaznacz polubione</button><button class="smallButton" id="copyFavs" type="button">📋 Kopiuj listę</button></div></div>
+<div class="baseBar"><div class="chipRow" role="group" aria-label="Które auta pokazać"><button type="button" class="chip" data-base-filter="all" aria-pressed="true">Wszystkie <span class="badgeCount" data-count="all">0</span></button><button type="button" class="chip" data-base-filter="new" aria-pressed="false">🕒 Nowe 24 h <span class="badgeCount" data-count="new">0</span></button><button type="button" class="chip" data-base-filter="ok" aria-pressed="false">✅ Spełniają kryteria <span class="badgeCount" data-count="ok">0</span></button><button type="button" class="chip" data-base-filter="check" aria-pressed="false">⚠️ Do sprawdzenia <span class="badgeCount" data-count="check">0</span></button><button type="button" class="chip" data-base-filter="fav" aria-pressed="false">❤️ Polubione <span class="badgeCount" data-count="fav">0</span></button><button type="button" class="chip" data-base-filter="mine" aria-pressed="false">➕ Dodane przez Ciebie <span class="badgeCount" data-count="mine">0</span></button><button type="button" class="chip" data-base-filter="sel" aria-pressed="false">☑ Zaznaczone <span class="badgeCount" data-count="sel">0</span></button></div><div class="sortBox"><label for="baseSort">Sortuj</label><select id="baseSort" class="formSelect"><option value="year">Najmłodszy rocznik</option><option value="new">Najnowsze ogłoszenia</option><option value="price">Najniższa cena</option><option value="km">Najmniejszy przebieg</option></select></div></div>
+<details class="panel customPanel" id="addPanel"><summary>➕ Dodaj auto z linku do ogłoszenia</summary><p>Wklej adres konkretnego ogłoszenia; reszta pól jest opcjonalna. Dodawaj tylko krótkie furgony dostawcze — nie osobowe i nie L2 / XL / Maxi. Jeśli to samo auto jest na drugim portalu, wybierz je w polu „To samo auto w innym portalu?”.</p>
+<form id="customForm"><div class="customGrid">
+<div class="field wide"><label for="offerUrl">Link do ogłoszenia *</label><input id="offerUrl" class="formText" type="url" placeholder="https://www.olx.pl/d/oferta/..." required></div>
+<div class="field wide"><label for="mergeOffer">To samo auto w innym portalu? (opcjonalnie)</label><select id="mergeOffer" class="formSelect"><option value="">Nowe auto w bazie</option></select></div>
+<div class="field titleField"><label for="offerTitle">Nazwa / opis</label><input id="offerTitle" class="formText" maxlength="180" placeholder="np. Peugeot Partner furgon L1, Gliwice"></div>
+<div class="field"><label for="offerModel">Model</label><select id="offerModel" class="formSelect"><optgroup label="Małe furgony"><option value="fiorino">Fiat Fiorino Cargo</option><option value="nemo">Citroën Nemo Van</option><option value="bipper">Peugeot Bipper Van</option></optgroup><optgroup label="Kompaktowe furgony — tylko L1"><option value="partner">Peugeot Partner Furgon</option><option value="berlingo">Citroën Berlingo Van</option><option value="combo">Opel Combo Cargo</option><option value="doblo">Fiat Doblò Cargo</option><option value="proacecity">Toyota ProAce City Van</option><option value="kangoo">Renault Kangoo Van (krótki)</option><option value="citan">Mercedes-Benz Citan Furgon (krótki)</option></optgroup></select></div>
+<div class="field"><label for="offerPrice">Cena (zł)</label><input id="offerPrice" class="formText" type="number" min="0" max="1000000" step="1" placeholder="31000"></div>
+<div class="field"><label for="offerYear">Rocznik</label><input id="offerYear" class="formText" type="number" min="1980" max="2035" step="1" placeholder="2022"></div>
+<div class="field"><label for="offerTown">Miejscowość</label><input id="offerTown" class="formText" maxlength="100" placeholder="Gliwice"></div>
+<div class="field"><label for="offerPublished">Data dodania na portalu (opcjonalnie)</label><input class="formText" type="datetime-local" id="offerPublished"><span class="tiny">Tylko jeśli data jest widoczna w ogłoszeniu; nie wpisuj daty zapisania.</span></div>
+<div class="field"><label class="checkLine" for="offerAccidentFree"><input type="checkbox" id="offerAccidentFree"> Sprzedający deklaruje bezwypadkowość</label><span class="tiny">Nie zastępuje kontroli historii i oględzin.</span></div>
+<div class="field wide"><label class="checkLine" for="offerCargo"><input id="offerCargo" type="checkbox" required> To dostawczy furgon z paką, krótki wariant (nie osobowy / nie XL / L2 / Maxi / Extra Long)</label></div><div class="field wide"><label for="offerNote">Notatka (opcjonalnie)</label><input id="offerNote" class="formText" maxlength="240" placeholder="np. Ładny, napisałem do sprzedawcy, sprawdzić VIN"></div>
+</div><div class="formActions"><button class="primary" type="submit" name="action" value="like">❤️ Dodaj i polub</button><button class="smallButton" type="submit" name="action" value="save">💾 Dodaj do bazy</button><span class="tiny">Dane pozostają na tym urządzeniu.</span></div></form></details>
+<div class="listTools"><p class="sectionIntro" id="baseShown"></p><button class="smallButton" id="selVisible" type="button">☑ Zaznacz widoczne</button></div>
+<p class="tiny selHint">☑ Zaznacz kilka aut (pole „Zaznacz” na karcie), a na dole pojawi się pasek: wyślij je razem na WhatsApp — sam wybierzesz komu — albo pokaż trasę przez ich miejscowości w Mapach Google.</p>
+<div class="results" id="baseResults"></div>
+<details class="panel newestPanel" id="newestBox"><summary>🌐 Szukaj nowych ogłoszeń — wszystkie portale od najnowszych, aukcje i salony</summary>
+<p class="tiny">Baza to migawka ze skanu i sama się nie odświeża. Te linki pokazują ogłoszenia na żywo: OLX, OTOMOTO i Allegro od razu od najnowszych (cena 28–33 tys. zł); na pozostałych portalach po otwarciu wybierz sortowanie „najnowsze”. Znalezione auto dodaj do bazy przyciskiem „➕ Dodaj auto z linku”.</p>
+<div class="recentPortalGrid" id="recentPortalLinks"></div>
+<h3 class="newestHead">🏷️ Poleasingowe i aukcje — wszystkie platformy</h3><p class="tiny">Na platformie ustaw sortowanie po dacie wystawienia. Szczegóły dostępu w zakładce „Poleasingowe”.</p><div class="recentPortals wideLinks" id="recentLeaseLinks"></div>
+<h3 class="newestHead">🏪 Salony i komisy — strony z ofertami</h3><p class="tiny">Tylko sprzedawcy z potwierdzoną stroną ofert. Pozostałe kontakty są w zakładce „Salony i komisy”.</p><div class="recentPortals wideLinks" id="recentDealerLinks"></div>
+</details>
+<details class="panel hiddenPanel hidden" id="hiddenBox"><summary>🙈 Ukryte auta (<span id="hiddenCount">0</span>) — kliknij, aby przywrócić</summary><div id="hiddenList"></div></details>
+<div id="savedSearchBox" class="hidden"><div class="secHead"><h2>🔖 Zapisane wyszukiwania (nie samochody)</h2></div><div class="results" id="savedSearchResults"></div></div></section>
+<section class="panel settings"><h2>💾 Pamięć na telefonie i komputerze</h2><p class="sectionIntro">Polubione i zapisane linki pozostają w pamięci przeglądarki tego urządzenia. Nie synchronizują się pomiędzy użytkownikami ani automatycznie nie trafiają do właściciela.</p><div class="toolsRow"><button class="smallButton" id="downloadBackup" type="button">⬇️ Pobierz kopię JSON</button><label class="smallButton" for="importBackup" style="cursor:pointer">⬆️ Wczytaj kopię</label><input id="importBackup" type="file" accept="application/json,.json"><button class="ghost" id="clearData" type="button">Usuń lokalne dane</button></div><div class="deviceWarning" id="appStatus">Aby użytkownik wysłał Ci auto, musi kliknąć przycisk WhatsApp, a następnie Wyślij w aplikacji WhatsApp.</div></section>
+</main><footer class="footer"><div class="container footerGrid"><span>AutoRadar v10.1 · tylko do prywatnego użytku · brak powiązania z portalami</span><span>Wyniki internetowe mogą być niepełne; bezwypadkowość wymaga sprawdzenia.</span></div></footer><div class="selBar hidden" id="selBar" role="region" aria-label="Zaznaczone auta">
+ <div class="selTop"><strong>☑ Zaznaczone: <span id="selCount">0</span></strong><span class="selIcons"><button class="smallButton" id="selShow" type="button">👁 Pokaż</button><button class="smallButton" id="selCopy" type="button" title="Kopiuj opis zaznaczonych aut" aria-label="Kopiuj opis zaznaczonych aut">📋</button><button class="ghost" id="selClear" type="button" title="Odznacz wszystkie" aria-label="Odznacz wszystkie">✕</button></span></div>
+ <div class="selActions"><a class="btnLink" id="selWhats" href="https://wa.me/" target="_blank" rel="noopener noreferrer">🟢 WhatsApp — wybierz, komu</a><a class="btnLink mutedLink" id="selMap" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">🗺️ Trasa w Mapach Google</a></div>
+ <div class="selRouteRow"><span class="tiny" id="selRoute"></span><button class="linkButton" id="selMore" type="button" aria-expanded="false" aria-controls="selSettings">✎ Start trasy</button></div>
+ <div class="selSettings hidden" id="selSettings"><label for="routeStart">Start trasy (puste pole = Twoja aktualna lokalizacja)</label><input id="routeStart" class="formText" maxlength="80" placeholder="np. Gliwice"><label class="checkLine" for="routeBack"><input type="checkbox" id="routeBack"> Powrót na start</label><span class="tiny">Kolejność przystanków układa się sama (z grubsza najkrótsza). Mapy Google przyjmują do 10 przystanków; najlepiej otwierać w aplikacji Mapy Google.</span></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<script>
+(() => { 'use strict';
+const STORE='autoradar-fiorino-v1',PHONE='48604091180';
+const MODELS=[
+{id:"fiorino",name:"Fiat Fiorino Cargo",brand:"fiat",slug:"fiat-fiorino",kind:"Mały furgon · do ok. 3,96 m",icon:"🚐",category:"dostawcze",group:"small",query:"Fiat Fiorino"},
+{id:"nemo",name:"Citroën Nemo Van",brand:"citroen",slug:"citroen-nemo",kind:"Mały furgon · bliźniak Fiorino",icon:"🚚",category:"dostawcze",group:"small",query:"Citroen Nemo"},
+{id:"bipper",name:"Peugeot Bipper Van",brand:"peugeot",slug:"peugeot-bipper",kind:"Mały furgon · bliźniak Fiorino",icon:"🚐",category:"dostawcze",group:"small",query:"Peugeot Bipper"},
+{id:"partner",name:"Peugeot Partner Furgon",brand:"peugeot",slug:"peugeot-partner",kind:"Kompaktowy dostawczy · krótki L1",icon:"🚐",category:"dostawcze",group:"compact",query:"Peugeot Partner"},
+{id:"berlingo",name:"Citroën Berlingo Van",brand:"citroen",slug:"citroen-berlingo",kind:"Kompaktowy dostawczy · krótki M / L1",icon:"🚚",category:"dostawcze",group:"compact",query:"Citroen Berlingo"},
+{id:"combo",name:"Opel Combo Cargo",brand:"opel",slug:"opel-combo",kind:"Kompaktowy dostawczy · krótki L1",icon:"🚐",category:"dostawcze",group:"compact",query:"Opel Combo"},
+{id:"doblo",name:"Fiat Doblò Cargo",brand:"fiat",slug:"fiat-doblo",kind:"Kompaktowy dostawczy · krótki L1",icon:"🚚",category:"dostawcze",group:"compact",query:"Fiat Doblo"},
+{id:"proacecity",name:"Toyota ProAce City Van",brand:"toyota",slug:"toyota-proace-city",kind:"Kompaktowy dostawczy · krótki L1",icon:"🚐",category:"dostawcze",group:"compact",query:"Toyota Proace City"},
+{id:"kangoo",name:"Renault Kangoo Van",brand:"renault",slug:"renault-kangoo",kind:"Kompaktowy dostawczy · krótka wersja, generacja może mieć 4,49 m",icon:"🚚",category:"dostawcze",group:"compact",query:"Renault Kangoo"},
+{id:"citan",name:"Mercedes-Benz Citan Furgon",brand:"mercedes-benz",slug:"mercedes-citan",kind:"Kompaktowy dostawczy · krótka wersja (starszy 4,32 m, nowy ok. 4,50 m)",icon:"🚐",category:"dostawcze",group:"compact",query:"Mercedes Citan"}
+];
+const PORTALS=[
+// Cała Polska — bez ograniczenia odległości (aut w budżecie jest mało, więc szukamy wszędzie).
+{id:'olxsl',name:'OLX',domain:'olx.pl',region:'all'},
+{id:'otomoto',name:'OTOMOTO',domain:'otomoto.pl',region:'all'},
+{id:'autoplac',name:'Autoplac',domain:'autoplac.pl',region:'all'},
+{id:'allegro',name:'Allegro',domain:'allegro.pl',region:'all'},
+{id:'gratka',name:'Gratka',domain:'gratka.pl',region:'all'},
+{id:'sprzedajemy',name:'Sprzedajemy.pl',domain:'sprzedajemy.pl',region:'all'},
+{id:'allegrolokalnie',name:'Allegro Lokalnie',domain:'allegrolokalnie.pl',region:'all'}
+];
+const $=id=>document.getElementById(id); const modelFor=id=>MODELS.find(x=>x.id===id)||MODELS[0];
+const node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
+function cleanUrl(raw){try{const u=new URL(String(raw||'').trim());if(!['https:','http:'].includes(u.protocol))return null;u.hash='';for(const k of [...u.searchParams.keys()])if(/^utm_/i.test(k)||['fbclid','gclid','msclkid','search_reason','utm_source'].includes(k))u.searchParams.delete(k);return u.href}catch{return null}}
+function sourceLinks(item){if(Array.isArray(item.links)&&item.links.length)return item.links.filter(s=>s&&cleanUrl(s.url)).map(s=>({url:cleanUrl(s.url),portal:String(s.portal||new URL(s.url).hostname)}));return cleanUrl(item.url)?[{url:cleanUrl(item.url),portal:item.portal||new URL(item.url).hostname}]:[]}
+function makeUrl(m,p){
+ if(p.id==='olxsl'){const path=m.category==='osobowe'?'samochody':'dostawcze';const u=new URL(`https://www.olx.pl/motoryzacja/${path}/q-${m.slug}/`);u.searchParams.set('search[filter_float_price:from]','28000');u.searchParams.set('search[filter_float_price:to]','33000');u.searchParams.set('search[order]','filter_float_year:desc');return u.href}
+ // OTOMOTO w kategorii dostawczych ignoruje model w ścieżce (/dostawcze/fiat/fiorino → wszystkie Fiaty), działa wyszukiwanie q-.
+ if(p.id==='otomoto'){const u=new URL(`https://www.otomoto.pl/dostawcze/${m.brand}/q-${m.id==='proacecity'?'proace-city':m.id}`);u.searchParams.set('search[filter_float_price:from]','28000');u.searchParams.set('search[filter_float_price:to]','33000');u.searchParams.set('search[order]','filter_float_year:desc');return u.href}
+ if(p.id==='autoplac')return `https://autoplac.pl/oferty/samochody-dostawcze/${m.brand}/${m.id}/cena-od-28-tysiecy/cena-do-33-tysiecy`;
+ if(p.id==='allegro'){const u=new URL(`https://allegro.pl/kategoria/${m.category==='osobowe'?'samochody-osobowe-4029':'samochody-dostawcze-do-3-5-t-257753'}`);u.searchParams.set('string',m.query);u.searchParams.set('price_from','28000');u.searchParams.set('price_to','33000');return u.href}
+ if(p.id==='gratka')return `https://gratka.pl/motoryzacja/dostawcze/furgony/${m.brand}/${m.id==='proacecity'?'proace-city':m.id}`;
+ if(p.id==='sprzedajemy')return `https://sprzedajemy.pl/motoryzacja/samochody-dostawcze/${m.brand}/temat/${m.id==='proacecity'?'proace-city':m.id}`;
+ if(p.id==='allegrolokalnie'){const u=new URL(`https://allegrolokalnie.pl/oferty/q/${encodeURIComponent(m.query)}`);u.searchParams.set('price_from','28000');u.searchParams.set('price_to','33000');return u.href}
+ return '#';
+}
+// Te same wyniki, posortowane od najnowszych (OLX, OTOMOTO, Allegro). Na pozostałych portalach sortowanie trzeba ustawić ręcznie.
+const SORTS_NEWEST=['olxsl','otomoto','allegro'];
+function newestUrl(m,p){const raw=makeUrl(m,p);try{const u=new URL(raw);if(p.id==='olxsl')u.searchParams.set('search[order]','created_at:desc');else if(p.id==='otomoto')u.searchParams.set('search[order]','created_at_first:desc');else if(p.id==='allegro')u.searchParams.set('order','n');return u.href}catch{return raw}}
+// Skan „ostatnie 24 h” (OTOMOTO i OLX, 12.11.2026, 15:35) — 10 modeli, cała Polska, cena 28–33 tys. zł. Pominięto wersje osobowe (Tepee, Multispace, Lounge).
+// Data publikacji = data utworzenia ogłoszenia na portalu (nie odświeżenia). ok:true tylko gdy spełnia wszystkie warunki. Te auta trafiają do „Bazy aut” (niżej).
+const VERIFIED_NEW_24H=[
+ {id:'new:partner:daleszyce-2022',type:'offer',ok:true,title:'Peugeot Partner furgon 2022 — Daleszyce',model:'partner',year:2022,price:31900,km:122000,town:'Daleszyce (świętokrzyskie)',listingPublishedAt:'2026-11-12T09:27:14Z',accidentFree:true,
+  issues:[],info:['Furgon (blaszak), polski salon, 1. właściciel — sprzedawca deklaruje bezwypadkowość','Potwierdź wersję L1 (nie Long)'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/peugeot-partner-ID6IjxMn.html'}]},
+ {id:'new:citan:tarnobrzeg-2021',type:'offer',ok:true,title:'Mercedes-Benz Citan 95 KM furgon 2021 — Tarnobrzeg',model:'citan',year:2021,price:32500,km:106000,town:'Tarnobrzeg (podkarpackie)',listingPublishedAt:'2026-11-12T04:20:17Z',accidentFree:true,
+  issues:[],info:['Furgon 2-osobowy, kupiony w polskim salonie — sprzedawca deklaruje bezwypadkowość','Sprzedawca wystawia fakturę VAT 23% — potwierdź, że 32 500 zł to cena brutto','Nowy Citan ma ok. 4,50 m — potwierdź krótką wersję'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/mercedes-benz-citan-ID6Ifb7Y.html'}]},
+ {id:'new:combo:gniezno-2019',type:'offer',ok:true,title:'Opel Combo furgon 2019 — Gniezno',model:'combo',year:2019,price:29900,km:196000,town:'Gniezno (wielkopolskie)',listingPublishedAt:'2026-11-11T20:58:13Z',accidentFree:true,
+  issues:[],info:['Furgon 2-osobowy, komis z miesięczną gwarancją — sprzedawca deklaruje bezwypadkowość','Potwierdź wersję L1 (nie XL)'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/opel-combo-ID6IjGEI.html'},{portal:'OLX',url:'https://www.olx.pl/d/oferta/opel-combo-navi-po-oplatach-gwarancja-CID5-ID1de60i.html'}]},
+ {id:'new:partner:pobiedziska-2019',type:'offer',ok:true,title:'Peugeot Partner 1.5 BlueHDi 130 KM furgon 2019 — Pobiedziska',model:'partner',year:2019,price:31900,km:302000,town:'Pobiedziska (wielkopolskie)',listingPublishedAt:'2026-11-11T15:54:07Z',accidentFree:true,
+  issues:[],info:['Furgon 3-osobowy, cena brutto (FV 23%) — sprzedawca deklaruje bezwypadkowość','Duży przebieg: ok. 302 tys. km wg opisu (w parametrach błędnie „302 km”)'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/peugeot-partner-ID6IgIFE.html'}]},
+ {id:'new:citan:lochow-2021',type:'offer',ok:false,title:'Mercedes-Benz Citan furgon 2021 — Łochów',model:'citan',year:2021,price:31000,km:112000,town:'Łochów (mazowieckie)',listingPublishedAt:'2026-11-12T06:06:32Z',accidentFree:false,
+  issues:['Brak deklaracji „bezwypadkowy”','Sprzedaż na fakturę VAT 23% — zapytaj, czy 31 000 zł to cena brutto'],info:['Furgon 2-osobowy, świeżo sprowadzony'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/mercedes-benz-citan-ID6IiYsm.html'}]},
+ {id:'new:berlingo:lublin-2018',type:'offer',ok:false,title:'Citroën Berlingo 1.6 HDi furgon 2018 — Lublin',model:'berlingo',year:2018,price:28000,km:233000,town:'Lublin (lubelskie)',listingPublishedAt:'2026-11-11T21:27:38Z',accidentFree:false,
+  issues:['Brak deklaracji „bezwypadkowy” (tylko „nieuszkodzony”)'],info:['Furgon 3-osobowy, cena brutto, sprowadzony z Holandii'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/citroen-berlingo-ID6IjGHl.html'},{portal:'OLX',url:'https://www.olx.pl/d/oferta/citroen-berlingo-citroen-berlingo-1-6-hdi-99km-2018r-6-drzwi-zadbany-zapraszam-CID5-ID1de72n.html'}]},
+ {id:'new:proace:opole-2018',type:'offer',ok:false,title:'Toyota ProAce 2018 — Opole',model:'proacecity',year:2018,price:32900,km:207000,town:'Opole (opolskie)',listingPublishedAt:'2026-11-11T15:31:28Z',accidentFree:false,
+  issues:['Rocznik 2018 = prawdopodobnie duży ProAce (klasa Expert/Jumpy), nie ProAce City','Brak deklaracji „bezwypadkowy”'],info:['Cena brutto, faktura VAT 23%, polski salon'],
+  links:[{portal:'OLX',url:'https://www.olx.pl/d/oferta/toyota-proace-salon-polska-i-wlasciciel-servis-vat-23-CID5-ID1ddLiD.html'}]},
+ {id:'new:combo:grojec-2015',type:'offer',ok:false,title:'Opel Combo izoterma 2015 — Grójec',model:'combo',year:2015,price:28600,km:153000,town:'Grójec (mazowieckie)',listingPublishedAt:'2026-11-11T14:36:45Z',accidentFree:false,
+  issues:['Zabudowa izoterma z agregatem — sprawdź, czy to krótka wersja','Brak deklaracji „bezwypadkowy”','Faktura VAT — potwierdź cenę brutto'],info:[],
+  links:[{portal:'OLX',url:'https://www.olx.pl/d/oferta/opel-combo-opel-combo-izoterma-doblo-CID5-ID1ddHh4.html'}]},
+ {id:'new:partner:cieszyn-2019',type:'offer',ok:false,title:'Peugeot Partner Van 1.5 BlueHDi 102 KM — Cieszyn',model:'partner',year:2019,price:29900,km:140000,town:'Cieszyn (śląskie)',listingPublishedAt:'2026-11-11T16:48:31Z',accidentFree:false,
+  issues:['Cena 29 900 zł + 23% VAT („tylko pełna faktura”) ≈ 36 800 zł brutto — ponad budżet','Brak wyraźnej deklaracji „bezwypadkowy” (na OLX: „nieuszkodzony”)'],
+  info:['Furgon (blaszak), 3 miejsca, serwisowany','Długość ładunku ok. 1,7 m — prawdopodobnie L1, potwierdź'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/peugeot-partner-van-1-5bluehdi-102ps-140000km-ID6IjG2Q.html'},{portal:'OLX',url:'https://www.olx.pl/d/oferta/peugeot-partner-van-1-5bluehdi-102ps-140000km-CID5-ID1ddQ6s.html'}]},
+ {id:'new:doblo:radomsko-2015',type:'offer',ok:false,title:'Fiat Doblò 1.6 105 KM, 2-osobowy blaszak — Radomsko',model:'doblo',year:2015,price:29500,km:146083,town:'Radomsko (łódzkie)',listingPublishedAt:'2026-11-12T10:23:47Z',accidentFree:false,
+  issues:['Faktura VAT — zapytaj, czy 29 500 zł to cena brutto','Brak deklaracji „bezwypadkowy” (tylko „nieuszkodzony”)'],
+  info:['W ogłoszeniu typ nadwozia „Kombi”, w opisie 2-osobowy blaszak z zabudową — sprawdź, czy to furgon'],
+  links:[{portal:'OLX',url:'https://www.olx.pl/d/oferta/fiat-doblo-fiat-doblo-pelna-faktura-vat-CID5-ID1denrG.html'}]},
+ {id:'new:doblo:chyzne-2016',type:'offer',ok:false,title:'Fiat Doblò 1.6 Maxi chłodnia — Chyżne',model:'doblo',year:2016,price:32900,km:174020,town:'Chyżne (małopolskie)',listingPublishedAt:'2026-11-12T08:51:16Z',accidentFree:true,
+  issues:['Wersja MAXI (dłuższa) z chłodnią — poza kryterium L1','Faktura VAT — potwierdź cenę brutto'],
+  info:['Sprzedawca deklaruje bezwypadkowość'],
+  links:[{portal:'OTOMOTO',url:'https://www.otomoto.pl/dostawcze/oferta/fiat-doblo-1-6-ID6IjHjG.html'}]}
+];
+// ===== Baza aut: konkretne ogłoszenia ze skanu portali 12.11.2026 =====
+// OTOMOTO, OLX, Autoplac i Poleasingowe.pl. Kryteria: 10 modeli, furgon, 28–33 tys. zł brutto, bezwypadkowy wg sprzedawcy,
+// wystawione 29.10–12.11.2026, cała Polska. listedOn = data utworzenia ogłoszenia na portalu (przy odnowionych może to być data ponownego wystawienia).
+// To migawka, plik offline sam jej nie odświeża.
+const BASE_CHECKED_AT='2026-11-12T16:00:00+01:00';
+const OTO='https://www.otomoto.pl/dostawcze/oferta/',OLXO='https://www.olx.pl/d/oferta/',PLA='https://poleasingowe.pl/pl/auctions/details/fiat-fiorino-furgon-blaszak/';
+const oto=p=>({portal:'OTOMOTO',url:OTO+p}),olx=p=>({portal:'OLX',url:OLXO+p});
+const VAT_CHECK='Faktura VAT — potwierdź, że cena jest brutto';
+const OLD_ID='Starszy numer ogłoszenia — mogło być wystawione wcześniej i odnowione';
+const AUCTION_ISSUES=['Cena wywoławcza NETTO — doliczysz 23% VAT i prowizję, a licytacja może podnieść cenę','Brak deklaracji bezwypadkowości — jest tylko wycena rzeczoznawcy','Sprawdź, czy aukcja jest dostępna dla osób prywatnych'];
+function scanCar(id,title,model,year,price,km,town,listedOn,links,info=[],extra={}){return {id:'scan:'+id,type:'offer',origin:'scan',title,model,year,price,km,town,listedOn,accidentFree:true,status:'ok',issues:[],info,links,...extra}}
+function auctionCar(id,year,price,km,ends){return {id:'scan:pl-'+id,type:'offer',origin:'scan',title:`Fiat Fiorino furgon ${year} — aukcja poleasingowa`,model:'fiorino',year,price,km,town:'',listedOn:null,accidentFree:false,status:'check',issues:AUCTION_ISSUES,info:[],auction:true,priceNet:true,auctionEnds:ends,links:[{portal:'Poleasingowe.pl',url:PLA+id}]}}
+const SCAN_CARS=[
+ scanCar('ID6IiRY3','Renault Kangoo 1.5 dCi 95 KM furgon 2023 — Proszowice','kangoo',2023,31000,195000,'Proszowice (małopolskie)','2026-10-31',[oto('renault-kangoo-1-5-dci-95ps-klima-zadbany-fv23-ID6IiRY3.html')],['Faktura VAT 23% — potwierdź, że 31 000 zł to cena brutto']),
+ scanCar('ID6IjxMn','Peugeot Partner furgon 2022 — Daleszyce','partner',2022,31900,122000,'Daleszyce (świętokrzyskie)','2026-11-12',[oto('peugeot-partner-ID6IjxMn.html'),olx('peugeot-partner-salon-polska-po-rozrzadzie-faktura-23-l1h1-CID5-ID1dbzr9.html')],['Polski salon, po wymianie rozrządu, wersja L1H1 (wg OLX)']),
+ scanCar('ID6Ib4lw','Toyota ProAce City furgon 2022 — Barcin','proacecity',2022,31500,217343,'Barcin (kujawsko-pomorskie)','2026-11-01',[oto('toyota-proace-city-ID6Ib4lw.html')]),
+ scanCar('ID6IiZjr','Peugeot Partner furgon 2021 — Kraków','partner',2021,32000,'','Kraków (małopolskie)','2026-11-02',[oto('peugeot-partner-ID6IiZjr.html')],['W ogłoszeniu przebieg „270 km” — to błąd, zapytaj o prawdziwy przebieg']),
+ scanCar('ID6IjqhV','Opel Combo 1.5 CDTI furgon 2021 — Oława','combo',2021,32000,161000,'Oława (dolnośląskie)','2026-11-08',[oto('opel-combo-ID6IjqhV.html'),olx('opel-combo-1-5-cdti-2021rok-jak-nowy-fv23-CID5-ID1damgU.html')]),
+ scanCar('ID6Ijjye','Opel Combo furgon 2021 — Kościerzyna','combo',2021,29990,115101,'Kościerzyna (pomorskie)','2026-11-06',[oto('opel-combo-ID6Ijjye.html')]),
+ scanCar('ID6IgzgP','Toyota ProAce City furgon 2021 — Wrocław','proacecity',2021,29520,200650,'Wrocław (dolnośląskie)','2026-11-05',[oto('toyota-proace-city-ID6IgzgP.html')]),
+ scanCar('ID6IjFos','Renault Kangoo furgon 2021 — Łódź','kangoo',2021,29889,95000,'Łódź (łódzkie)','2026-11-11',[oto('renault-kangoo-ID6IjFos.html')],[],{listingPublishedAt:'2026-11-11T12:56:28Z'}),
+ scanCar('ID6IhfkG','Renault Kangoo L1H1 furgon 2021 — Białystok','kangoo',2021,29900,193000,'Białystok (podlaskie)','2026-11-09',[oto('renault-kangoo-l1h1-auto-kupione-w-aso-renault-gwarancja-bardzo-oszczedny-i-dynamiczny-silnik-6-cio-stopniowa-skrzynia-biegow-parktronik-klimatyzacja-tempomat-gps-mp3-bluetooth-w-100-oryginalny-przebieg-w-100-bezwypadkowy-w-100-nie-malowany-oryginalny-lakier-ID6IhfkG.html')],['Kupiony w ASO, wersja L1H1 (wg tytułu)']),
+ scanCar('ID6IhcjG','Renault Kangoo furgon 2021 — Warszawa','kangoo',2021,32900,150000,'Warszawa (mazowieckie)','2026-11-09',[oto('renault-kangoo-ID6IhcjG.html')],[VAT_CHECK]),
+ scanCar('ID6Ibuaz','Renault Kangoo Van furgon 2021 — Warszawa','kangoo',2021,30701,210000,'Warszawa (mazowieckie)','2026-11-05',[oto('renault-kangoo-van-ID6Ibuaz.html')]),
+ scanCar('ID6Ifb7Y','Mercedes-Benz Citan furgon 2021 — Tarnobrzeg','citan',2021,32500,106000,'Tarnobrzeg (podkarpackie)','2026-11-12',[oto('mercedes-benz-citan-ID6Ifb7Y.html')],['Faktura VAT 23% — potwierdź, że 32 500 zł to cena brutto','Nowy Citan ma ok. 4,50 m — potwierdź krótką wersję']),
+ scanCar('ID6IjCAa','Opel Combo furgon 2020 — Blękwit','combo',2020,29900,97000,'Blękwit (wielkopolskie)','2026-11-10',[oto('opel-combo-ID6IjCAa.html')]),
+ scanCar('ID6IiLtx','Opel Combo furgon 2020 — Kościerzyna','combo',2020,29990,116148,'Kościerzyna (pomorskie)','2026-10-29',[oto('opel-combo-ID6IiLtx.html')]),
+ scanCar('ID6Iji9j','Renault Kangoo furgon 2020 — Żółwin','kangoo',2020,28000,142500,'Żółwin (mazowieckie)','2026-11-06',[oto('renault-kangoo-ID6Iji9j.html')]),
+ scanCar('ID6Ijr58','Renault Kangoo furgon 2020 — Wieliczka','kangoo',2020,28900,125000,'Wieliczka (małopolskie)','2026-11-08',[oto('renault-kangoo-ID6Ijr58.html')]),
+ scanCar('ID6Iji6e','Fiat Doblò L1H1 furgon 2019 — Nadarzyn','doblo',2019,29520,174900,'Nadarzyn (mazowieckie)','2026-11-06',[oto('fiat-doblo-l1h1-hak-super-cena-ID6Iji6e.html')],['24 000 zł netto + 23% VAT = 29 520 zł brutto']),
+ scanCar('ID6Ij6Zm','Fiat Fiorino furgon 2019 — Ciechanów','fiorino',2019,31980,45775,'Ciechanów (mazowieckie)','2026-11-03',[oto('fiat-fiorino-salon-pl-oryginal-lakier-i-niski-przebieg-ID6Ij6Zm.html')],['Polski salon, oryginalny lakier (wg tytułu)']),
+ scanCar('ID6FyVlt','Fiat Doblò furgon 2019 — Chorzów','doblo',2019,28900,148000,'Chorzów (śląskie)','2026-10-31',[oto('fiat-doblo-ID6FyVlt.html')],[OLD_ID]),
+ scanCar('ID6IgIFE','Peugeot Partner 1.5 BlueHDi 130 KM furgon 2019 — Pobiedziska','partner',2019,31900,302000,'Pobiedziska (wielkopolskie)','2026-11-11',[oto('peugeot-partner-ID6IgIFE.html')],['Duży przebieg: ok. 302 tys. km wg opisu (w parametrach błędnie „302 km”)','Cena brutto (faktura VAT 23%)']),
+ scanCar('ID6HKR94','Peugeot Partner furgon 2019 — Sochaczew','partner',2019,31800,166000,'Sochaczew (mazowieckie)','2026-11-09',[oto('peugeot-partner-ID6HKR94.html')],[OLD_ID]),
+ scanCar('ID6Ijjuz','Opel Combo furgon 2019 — Kościerzyna','combo',2019,28990,169475,'Kościerzyna (pomorskie)','2026-11-06',[oto('opel-combo-ID6Ijjuz.html')]),
+ scanCar('ID6IjGEI','Opel Combo furgon 2019 — Gniezno','combo',2019,29900,196000,'Gniezno (wielkopolskie)','2026-11-11',[oto('opel-combo-ID6IjGEI.html'),olx('opel-combo-navi-po-oplatach-gwarancja-CID5-ID1de60i.html')],['Komis, miesięczna gwarancja']),
+ scanCar('ID6Ij5aL','Opel Combo furgon 2019 — Nowa Wieś Rzeczna','combo',2019,29550,206000,'Nowa Wieś Rzeczna (pomorskie)','2026-11-03',[oto('opel-combo-ID6Ij5aL.html'),olx('opel-combo-naviklimaserwis-asobezwypadkowyzadbanyz-niemiec-CID5-ID1d5NKL.html'),{portal:'Autoplac',url:'https://autoplac.pl/oferta/opel/combo/e-2019r-bezwypadkowy-czujniki-parkowania-zadbany-0135-6882-EN'}],['Sprowadzony z Niemiec, serwisowany w ASO (wg OLX)']),
+ scanCar('ID6IdQEq','Opel Combo furgon 2019 — Żory','combo',2019,32900,34543,'Żory (śląskie)','2026-11-04',[oto('opel-combo-ID6IdQEq.html')]),
+ scanCar('ID6IiY0D','Renault Kangoo 1.5 dCi 90 KM furgon 2019 — Miłocice','kangoo',2019,29900,151000,'Miłocice (małopolskie)','2026-11-02',[oto('renault-kangoo-ID6IiY0D.html'),olx('renault-kangoo-1-5-dci-90-km-fv23-salon-pl-oryginal-bez-adblue-euro-6-CID5-ID1d4Irm.html')]),
+ scanCar('ID6IjaTs','Renault Kangoo furgon 2019, benzyna, automat — Grudziądz','kangoo',2019,29900,162839,'Grudziądz (kujawsko-pomorskie)','2026-11-04',[oto('renault-kangoo-ID6IjaTs.html')]),
+ scanCar('ID6Id56Y','Fiat Doblò furgon 2018 — Warszawa','doblo',2018,30000,185000,'Warszawa (mazowieckie)','2026-11-01',[oto('fiat-doblo-ID6Id56Y.html')]),
+ scanCar('ID6Ijqaa','Fiat Doblò furgon 2018 — Włocławek','doblo',2018,29000,121000,'Włocławek (kujawsko-pomorskie)','2026-11-08',[oto('fiat-doblo-ID6Ijqaa.html')]),
+ scanCar('ID6IguLc','Fiat Doblò Van furgon 2018 — Paczkowo','doblo',2018,32999,217500,'Paczkowo (wielkopolskie)','2026-11-03',[oto('fiat-doblo-ID6IguLc.html')]),
+ scanCar('ID6IiSEq','Citroën Berlingo Van furgon 2018 — Ostrów Wielkopolski','berlingo',2018,29900,101500,'Ostrów Wielkopolski (wielkopolskie)','2026-10-31',[oto('citroen-berlingo-van-ID6IiSEq.html'),olx('citroen-berlingo-van-salon-polska-bezwypadkowy-CID5-ID1d3dLJ.html')],['Polski salon (wg OLX)']),
+ scanCar('ID6I9BM5','Peugeot Partner II furgon L1 1.6 VTi 2018 — Kicin','partner',2018,31800,112917,'Kicin (wielkopolskie)','2026-11-06',[oto('peugeot-partner-ii-furgon-l1-1-6-vti-ID6I9BM5.html')]),
+ scanCar('ID6Ij50T','Peugeot Partner furgon 2018 — Gorzów Wielkopolski','partner',2018,29900,136000,'Gorzów Wielkopolski (lubuskie)','2026-11-03',[oto('peugeot-partner-ID6Ij50T.html'),olx('peugeot-partner-pierwszy-wlasciciel-CID5-ID1d5MR5.html')],['Pierwszy właściciel (wg OLX)']),
+ scanCar('ID6IjtpS','Peugeot Partner furgon 2018 — Warszawa','partner',2018,32899,122000,'Warszawa (mazowieckie)','2026-11-09',[oto('peugeot-partner-ID6IjtpS.html')],[VAT_CHECK]),
+ scanCar('ID6Ij50p','Peugeot Partner 1.6 HDi furgon 2018 — Sędziszów Małopolski','partner',2018,29766,163740,'Sędziszów Małopolski (podkarpackie)','2026-11-03',[oto('peugeot-partner-ID6Ij50p.html'),olx('peugeot-partner-1-6hdi-polski-salon-fv23-doinwestowany-gwarancja-przebiegu-vat-1-klim-CID5-ID1d5MoI.html')],['24 200 zł netto + 23% VAT = 29 766 zł brutto']),
+ scanCar('ID6IjkJh','Opel Combo furgon 2018 — Staszów','combo',2018,32000,191000,'Staszów (świętokrzyskie)','2026-11-07',[oto('opel-combo-ID6IjkJh.html')]),
+ scanCar('ID6Ijgyz','Peugeot Partner furgon 2017 — Gniezno','partner',2017,32999,172000,'Gniezno (wielkopolskie)','2026-11-05',[oto('peugeot-partner-ID6Ijgyz.html')]),
+ scanCar('ID6GGy5A','Renault Kangoo furgon 2017 — Rawa Mazowiecka','kangoo',2017,29900,220000,'Rawa Mazowiecka (łódzkie)','2026-11-10',[oto('renault-kangoo-ID6GGy5A.html')],[OLD_ID]),
+ scanCar('ID6IiVx9','Citroën Berlingo furgon 2015 — Sanok','berlingo',2015,28900,68600,'Sanok (podkarpackie)','2026-11-03',[oto('citroen-berlingo-ID6IiVx9.html')]),
+ scanCar('ID1d2Aan','Fiat Doblò 3-osobowy 2018 — Zamość','doblo',2018,29900,159800,'Zamość (lubelskie)','2026-10-30',[olx('fiat-doblo-auto-w-super-stanie-3-osobowe-bezwypadkowy-CID5-ID1d2Aan.html')],['Na OLX w kategorii osobowe (3 miejsca) — potwierdź, że to furgon']),
+ scanCar('ID6IjAP7','Fiat Fiorino furgon 2019 — Kielce','fiorino',2019,29900,35000,'Kielce (świętokrzyskie)','2026-11-10',[oto('fiat-fiorino-ID6IjAP7.html')],[],{status:'check',issues:['W opisie „Fak Vat + 23%” — 29 900 zł może być ceną netto (wtedy ok. 36 800 zł brutto)']}),
+ scanCar('ID6IiTlf','Fiat Doblò 1.6 chłodnia / mroźnia 2016 — Poznań','doblo',2016,28600,148000,'Poznań (wielkopolskie)','2026-10-31',[oto('fiat-doblo-1-6-tdi-135km-2016r-3-osoby-izoterma-chlodnia-mroznia-klima-agregat-thermo-king-v100-230v-29-20-ID6IiTlf.html')],['3 miejsca'],{status:'check',issues:['Zabudowa chłodnicza (izoterma, agregat Thermo King) — sprawdź, czy Ci pasuje i czy to krótka wersja']}),
+ scanCar('ID6IiTbb','Fiat Doblò chłodnia / mroźnia 2014 — Gołaczewy','doblo',2014,28500,75852,'Gołaczewy (małopolskie)','2026-10-31',[oto('fiat-doblo-scudo-tolento-ducato-jumper-master-kilkanascie-sztuk-chlodnia-mroznia-kilka-sztuk-ID6IiTbb.html')],[],{status:'check',issues:['Chłodnia / mroźnia; sprzedawca ma kilkanaście aut — zapytaj, którego dotyczy cena i czy to krótka wersja']}),
+ auctionCar('9kyddk61',2021,25500,180832,'2026-11-19'),
+ auctionCar('9mjddrl9',2021,22900,209293,'2026-11-19'),
+ auctionCar('1xokkx21',2022,19200,58627,'2026-11-18'),
+ auctionCar('1dlvvl0e',2022,19100,'','2026-11-18'),
+ auctionCar('ebo885o1',2022,18000,59324,'2026-11-18')
+];
+// Ogłoszenia, które zniknęły z portalu (HTTP 410). Zapisane wcześniej kopie dostają ostrzeżenie.
+const EXPIRED_URLS=new Map([['https://www.otomoto.pl/dostawcze/oferta/peugeot-partner-ID6IdGy6.html','2026-11-12']]);
+// Dawna zakładka „Nowe 24h” jest teraz częścią bazy: auta, które już są w skanie, dostają dokładną godzinę wystawienia,
+// a pozostałe (niespełniające wszystkich warunków) trafiają do bazy jako „Do sprawdzenia” z opisem, czego brakuje.
+const dayPL=iso=>{try{return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(iso))}catch{return String(iso).slice(0,10)}};
+for(const x of VERIFIED_NEW_24H){const s=SCAN_CARS.find(c=>c.links.some(l=>x.links.some(m=>m.url===l.url)));if(s)s.listingPublishedAt=x.listingPublishedAt;else SCAN_CARS.push({...x,origin:'scan',status:x.ok?'ok':'check',listedOn:dayPL(x.listingPublishedAt)})}
+// ===== Paczka „furgony 12.11.2026” od użytkownika: 11 ogłoszeń. 5 już było w bazie (dostają tylko dopiski), 6 dochodzi. =====
+// Przy pierwszym otwarciu wszystkie 11 trafia do polubionych (jednorazowo — późniejsze „odlubienie” zostaje).
+const PACK_ID='paczka-2026-11-12';
+const packCar=(id,title,model,year,price,km,town,listedOn,links,info,issues,extra={})=>({...scanCar(id,title,model,year,price,km,town,listedOn,links,info),accidentFree:false,status:'check',issues,pack:true,...extra});
+const NO_AF='Bezwypadkowości nie podano w paczce — zapytaj sprzedawcę';
+SCAN_CARS.push(
+ packCar('ID18aBfp','Citroën Berlingo III 1.2 benzyna 110 KM furgon 2020 — Sokołów Podlaski','berlingo',2020,28900,119000,'Sokołów Podlaski (mazowieckie)','2026-10-27',[olx('berlingo-iii-2020r-1-2-benzyna-klima-CID5-ID18aBfp.html')],['Sprowadzony z Niemiec, serwis ASO, po rozrządzie, nowe opony, hak — osoba prywatna'],['Przebieg: 119 000 km w parametrach, 105 tys. km w opisie — zapytaj, który jest prawdziwy',NO_AF,'Potwierdź krótką wersję L1']),
+ packCar('ID6IfUES','Opel Combo 1.2 benzyna 110 KM furgon 2022 — Tuchola','combo',2022,25900,160000,'Tuchola (kujawsko-pomorskie)',null,[oto('opel-combo-ID6IfUES.html')],['Import, 2 miejsca, 1. rejestracja 19.04.2022 — osoba prywatna, cena do negocjacji'],['Najtańsze z paczki — zapytaj, dlaczego','Import: kraj pochodzenia i historia serwisowa',NO_AF]),
+ packCar('ID1cO49z','Renault Express Van 1.3 benzyna 105 KM 2021 — Pass k. Błonia','kangoo',2021,30000,308000,'Pass (mazowieckie)','2026-10-22',[olx('renault-express-CID5-ID1cO49z.html')],['Polski, 2-osobowy — osoba prywatna','Renault Express Van to mały furgon spoza listy 10 modeli — pokazany przy Kangoo'],['Bardzo duży przebieg jak na benzynę (308 000 km) — stan silnika, sprzęgła i zawieszenia',NO_AF]),
+ packCar('cararena-327243','Toyota ProAce City 1.5 D-4D furgon 2023 — aukcja CarArena, Słomczyn','proacecity',2023,25203,162466,'Słomczyn (mazowieckie)',null,[{portal:'CarArena',url:'https://cararena.pl/327243-toyota-proace-city-proace-city-1-5-d-4d-standard-diesel-2023'}],['Rej. WD6791R, raport DEKRA na stronie aukcji','Odbiór po ponad 7 dniach; lokalizacja Słomczyn przybliżona'],['Aukcja kończy się 13.11 o 11:55 — 31 000 zł brutto to cena obecna, może wzrosnąć','Doliczysz opłatę aukcyjną — policz ją na stronie („Oblicz opłatę”)','Przeczytaj raport DEKRA — brak deklaracji „bezwypadkowy”'],{auction:true,priceNet:true,auctionEnds:'2026-11-13'}),
+ packCar('ID1cyAsA','Toyota ProAce City 1.5 diesel 102 KM furgon 2021 — Częstochowa','proacecity',2021,30900,220000,'Częstochowa (śląskie)',null,[olx('toyota-proace-city-berlingo-partner-salon-polski-1-5-rok-2021-CID5-ID1cyAsA.html')],['Salon PL, 1. rejestracja 08.11.2021, 2 miejsca, tempomat — osoba prywatna','Częstochowa-Grabówka; oglądanie: sobota 15.11 od rana','Ogłoszenie odświeżone 11.11.2026'],['W ogłoszeniu „220 km” — potwierdź, że to ok. 220 tys. km',NO_AF]),
+ packCar('ID6IiejF','Renault Kangoo 1.5 dCi 95 KM furgon 2021 (zielony) — Radomsko','kangoo',2021,31900,163000,'Radomsko (łódzkie)',null,[oto('renault-kangoo-ID6IiejF.html')],['Komis Auto Handel RADMAR, ul. Osiedlowa 9','1. rejestracja 26.04.2021, z Niemiec, jeden właściciel, faktura VAT marża, cena do negocjacji'],['Z Niemiec: obejrzyj historię serwisową i dokumenty przebiegu',NO_AF])
+);
+// Auta z paczki, które już były w bazie: dopiski z paczki i miejsce aukcji (potrzebne do trasy).
+const PACK_NOTES={'scan:ID6IjxMn':{info:['Faktura VAT 23% — potwierdź, że 31 900 zł to cena brutto']},'scan:ID6IgzgP':{info:['Potwierdź krótką wersję L1 i historię serwisową przy tym przebiegu']},'scan:ID6Ij6Zm':{info:['Bardzo niski przebieg — sprawdź odczyty z przeglądów na historiapojazdu.gov.pl']},
+ 'scan:pl-1dlvvl0e':{town:'Grójec (mazowieckie)',info:['Odbiór: Janówek 27A, 05-600 Grójec','1.3 diesel 95 KM, rej. WJ4327L, właściciel Leasys','Przebiegu brak na stronie — jest w opinii rzeczoznawcy (PDF); cena minimalna jeszcze nieosiągnięta, licytacja wymaga konta']},
+ 'scan:pl-9kyddk61':{town:'Warszawa (mazowieckie)',info:['Oglądanie: Warszawa, ul. Szyszkowa 20, po umówieniu (tel. w ogłoszeniu)','1.3 diesel 80 KM, rej. WW9701W','Tylko przelew — bez leasingu i kredytu']}};
+for(const [id,x] of Object.entries(PACK_NOTES)){const s=SCAN_CARS.find(c=>c.id===id);if(!s)continue;if(x.town)s.town=x.town;s.info=[...(s.info||[]),...x.info];s.pack=true}
+const PACK_IDS=['scan:ID6IjxMn','scan:ID18aBfp','scan:ID6IgzgP','scan:ID6Ij6Zm','scan:ID6IfUES','scan:ID1cO49z','scan:pl-1dlvvl0e','scan:pl-9kyddk61','scan:cararena-327243','scan:ID1cyAsA','scan:ID6IiejF'];
+const DEALER_SOURCES=[{"name":"Superauto.pl — używane dostawcze","area":"local","city":"Chorzów / online","url":"https://www.superauto.pl/samochody-uzywane/dostawcze","phone":"","badge":"Strona działa","note":"Portal używanych dostawczych. Oferta ogólnopolska; w wynikach wiele aut wyraźnie droższych niż 33 tys. zł. Sprawdź cenę BRUTTO i wersję L1.","source":"Oficjalna strona + arkusz","id":"dealer-1","address":"ul. Hajducka 18, 41-500 Chorzów"},{"name":"VEHIS — dostawcze używane","area":"online","city":"Ogólnopolski / online","url":"https://vehis.pl/samochody-uzywane/dostawcze","phone":"+48 32 308 84 44","badge":"Strona w arkuszu","note":"Lista dostawczych i oferta finansowania. Dostępność w Śląskiem, wersję L1 i cenę zakupu trzeba sprawdzić przy każdym aucie.","source":"Arkusz użytkownika","id":"dealer-2","address":"Nie podano w wynikach"},{"name":"Porsche Inter Auto — VW używane","area":"local","city":"Katowice, Sosnowiec, Tychy, Rybnik","url":"https://www.porscheinterauto.pl/salony/porsche-katowice-volkswagen","extra":[{"label":"🚐 Oferty VW Dostawcze (PIA Market) ↗","url":"https://www.piamarket.pl/samochody/klient/oferty/wszystkie/1/volkswagen-dostawcze"},{"label":"🏷️ Profil OTOMOTO (Katowice) ↗","url":"https://porschekatowice.otomoto.pl/"}],"phone":"+48 32 746 92 00","badge":"Dealer potwierdzony","note":"Autoryzowany dealer VW z działem aut używanych. Szukaj Caddy Cargo, ale aktualnej oferty do 33 tys. zł nie potwierdzono. W arkuszu: na liście ofert widoczny tylko większy Transporter.","source":"Oficjalny dealer + arkusz","id":"dealer-3","address":"Brak pełnego adresu; w arkuszu Tychy, ul. Beskidzka 105 (do potwierdzenia)"},{"name":"Volkswagen Bednarek — samochody dostawcze","area":"outside","city":"Łódź","url":"","phone":"","badge":"Poza Śląskiem","note":"W arkuszu brak potwierdzonej bieżącej oferty małego dostawczaka w wymaganej cenie. Oferty: na OTOMOTO wpisz „Bednarek” (profil VW Samochody Dostawcze).","source":"Arkusz użytkownika","id":"dealer-4","address":"ul. Szczecińska 38A, 91-222 Łódź"},{"name":"Grupa Krotoski — samochody używane","area":"outside","city":"Łódź","url":"https://www.krotoski.com","phone":"","badge":"Poza Śląskiem","note":"Łódź — dalej od Gliwic, ale odległość nie wyklucza. Brak potwierdzonego pasującego auta.","source":"Arkusz użytkownika","id":"dealer-5","address":"ul. Niciarniana 51/53, Łódź"},{"name":"Auto-Gazda Citroën / Opel — używane","area":"local","city":"Gliwice","url":"https://www.auto-gazda.pl/citroen/lokalizacje/gliwice/","phone":"+48 507 014 860","badge":"Aktualny dealer potwierdzony","note":"Toszecka 137A. W arkuszu figuruje dawna nazwa Makrocar (stary numer z katalogu: 32 40 10 500); aktualna oficjalna strona wskazuje Auto-Gazda oraz kontakt do doradcy aut używanych. Brak potwierdzonej oferty 28–33 tys. zł.","source":"Oficjalna strona Auto-Gazda + arkusz","id":"dealer-6","address":"ul. Toszecka 137A, Gliwice"},{"name":"Komis przy Oświęcimskiej 1A","area":"local","city":"Mikołów","url":"","phone":"","badge":"Do weryfikacji","note":"W arkuszu nieustalona nazwa firmy, brak strony i bieżącej oferty. Nie traktuj jako zweryfikowanego komisu.","source":"Arkusz użytkownika","id":"dealer-7","address":"ul. Oświęcimska 1A, 43-190 Mikołów"},{"name":"Komis przy Gdańskiej 10","area":"outside","city":"Szczecin","url":"","phone":"","badge":"Do weryfikacji","note":"Szczecin. Brak strony i potwierdzonych aktualnych ofert.","source":"Arkusz użytkownika","id":"dealer-8","address":"ul. Gdańska 10, 70-660 Szczecin"},{"name":"Import samochodów — Zbigniew Kot","area":"outside","city":"Stalowa Wola","url":"","phone":"","badge":"Do weryfikacji","note":"Stalowa Wola. W arkuszu brak potwierdzonych aktualnych ofert.","source":"Arkusz użytkownika","id":"dealer-9","address":"ul. Sandomierska 137, 37-464 Stalowa Wola"},{"name":"Dostawcze.pl — wpis katalogowy","area":"local","city":"Imielin","url":"","phone":"","badge":"Do weryfikacji","note":"W arkuszu nazwa i lokalizacja z katalogu, ale bez potwierdzonej aktywnej strony lub oferty.","source":"Arkusz użytkownika","id":"dealer-10","address":"Imielin, 41-407 (w katalogu bez ulicy)"}];
+const LEASING_SOURCES=[
+ {name:'Poleasingowe.pl — samochody dostawcze',url:'https://poleasingowe.pl/pl/auctions/list/pub/all/vehicles/ecr_carbig',group:'Aukcje',access:'mixed',local:false,detail:'Bezpośrednio do listy aut dostawczych. Ustaw cenę, województwo, model i sprawdź, czy aukcja jest dostępna osobom fizycznym.',hint:'Nie każda aukcja dla osoby prywatnej; możliwa prowizja.'},
+ {name:'CarArena — dostawcze',url:'https://cararena.pl/aukcje/samochody-dostawcze',group:'Aukcje',access:'mixed',local:false,detail:'Lista aukcji pojazdów dostawczych. Niektóre linie licytacji są tylko dla firm, część cen jest ukryta.',hint:'Sprawdź wymagania rejestracyjne i opłatę aukcyjną.'},
+ {name:'CarArena — dostawcze w Katowicach',url:'https://cararena.pl/aukcje-powindykacyjne/samochody-dostawcze/l-katowice',group:'Aukcje',access:'mixed',local:true,detail:'Wyniki lokalizowane na Katowice. W wynikach mogą być także furgony wymagające logowania do poznania ceny.',hint:'Bardzo blisko Gliwic; cena i dostępność mogą być niejawne.'},
+ {name:'PKO Leasing — aukcje poleasingowe',url:'https://aukcje.pkoleasing.pl/pl/auctions/list/all/all/vehicles',group:'Leasingodawcy i banki',access:'mixed',local:false,detail:'Oficjalna platforma sprzedaży poleasingowej, także po Raiffeisen Leasing. Wyszukaj modele i ustaw cenę oraz datę wystawienia.',hint:'Dawny Raiffeisen Leasing — teraz PKO Leasing; sprawdź zasady aukcji.'},
+ {name:'Automarket PKO — samochody dostawcze',url:'https://www.automarket.pl/samochody-dostawcze',group:'Leasingodawcy i banki',access:'mixed',local:false,detail:'Oferty aut dostawczych używanych i nowych. Wybierz zakup za gotówkę zamiast sugerować się samą ratą.',hint:'Cena zakupu i rata finansowania to różne wartości.'},
+ {name:'mLeasing — portal aukcyjny',url:'https://portalaukcyjny.mleasing.pl/',group:'Leasingodawcy i banki',access:'business',local:false,detail:'Licytacje aut dostawczych i innych przedmiotów poleasingowych. Udział w aukcjach wyłącznie dla przedsiębiorców.',hint:'Tylko firmy — konto firmowe i regulamin.'},
+ {name:'Arval AutoSelect — również Sosnowiec',url:'https://autoselect.arval.pl/',group:'Sprzedawcy poleasingowi',access:'mixed',local:true,detail:'Sprzedaż aut po wynajmie dla firm i osób prywatnych. Punkt Arval Store Sosnowiec; filtruj wyłącznie krótkie dostawcze furgony.',hint:'Punkt w Sosnowcu; oferty nie muszą obejmować dostawczych w budżecie.'},
+ {name:'Arval MotorTrade — aukcje zawodowe',url:'https://www.arval.pl/oferta/auta-poleasingowe',group:'Sprzedawcy poleasingowi',access:'business',local:false,detail:'Oficjalny opis kanału MotorTrade. Aukcje skierowane do profesjonalnych sprzedawców i dealerów, nie do wszystkich osób prywatnych.',hint:'B2B / profesjonalni handlarze; link prowadzi do strony informacyjnej.'},
+ {name:'Athlon Car Outlet — oferty przez OTOMOTO',url:'https://www.athlon.com/pl/samochody-poleasingowe/',group:'Sprzedawcy poleasingowi',access:'mixed',local:false,detail:'Oficjalna strona Athlon z odnośnikiem do ofert Car Outlet dla klientów indywidualnych na OTOMOTO.',hint:'Dalej trzeba przejść do ofert Athlon w OTOMOTO.'},
+ {name:'VEHIS — poleasingowe dostawcze',url:'https://vehis.pl/kolekcje/samochody-poleasingowe-dostawcze',group:'Sprzedawcy poleasingowi',access:'mixed',local:false,detail:'Dedykowana kategoria poleasingowych aut dostawczych. Wyszukaj mały furgon, ustaw limit 33 tys. zł i region.',hint:'Może dominować finansowanie; sprawdź cenę całkowitą zakupu.'},
+ {name:'BNP Paribas Leasing — aukcje',url:'https://leasingsolutions.bnpparibas.pl/kontakt/strefa-obslugi-klienta/aukcje-poleasingowe/',group:'Leasingodawcy i banki',access:'mixed',local:false,detail:'Oficjalna strona prowadząca do bnp.autoprzetarg.pl, gdzie pojawiają się także dostawcze auta po leasingu.',hint:'Przejście przez serwis partnera; zasady zakupu zależą od aukcji.'}
+];
+const SEARCHES=MODELS.flatMap(m=>PORTALS.map(p=>({id:`s:${m.id}:${p.id}`,type:'search',model:m.id,modelName:m.name,portal:p.name,region:p.region,domain:p.domain,title:`${m.name} — ${p.name}`,pid:p.id,url:makeUrl(m,p),newest:newestUrl(m,p)})));
+const NOTE_MAX=1000;
+const fresh=()=>({offers:[],favorites:[],hidden:[],selected:[],packs:[],notes:{},prefs:{model:'all',region:'all',time:'all',base:'all',sort:'year',routeStart:'Gliwice',routeBack:false}});
+const str=(v,max)=>typeof v==='string'?v.trim().slice(0,max):(typeof v==='number'&&Number.isFinite(v)?String(v):'');
+const num=(v,min,max)=>{const n=Number(v);return v!==''&&v!==null&&Number.isFinite(n)&&n>=min&&n<=max?Math.round(n):''};
+const strList=v=>Array.isArray(v)?v.filter(s=>typeof s==='string'&&s.trim()).slice(0,8).map(s=>s.trim().slice(0,300)):null;
+const isDay=v=>typeof v==='string'&&/^\d{4}-\d\d-\d\d$/.test(v)&&Number.isFinite(Date.parse(v));
+function normalizeOffer(x){
+ const links=sourceLinks(x).slice(0,10).map(s=>({url:s.url,portal:str(s.portal,80)||new URL(s.url).hostname}));
+ const pub=x.listingPublishedAt?new Date(x.listingPublishedAt):null;
+ const out={...x,title:str(x.title,180),model:str(x.model,40),modelName:str(x.modelName,80),links,url:links[0].url,portal:links[0].portal,price:num(x.price,0,1000000),year:num(x.year,1980,2035),km:num(x.km,0,2000000),town:str(x.town,100),note:str(x.note,600),accidentFree:x.accidentFree===true,listingPublishedAt:pub&&Number.isFinite(pub.getTime())?pub.toISOString():null,created:str(x.created,40),
+  // Kopie aut ze skanu (także z dawnych zakładek „Sprawdzone” i „Nowe 24h”) mają origin 'scan'; reszta to auta dodane przez użytkownika.
+  origin:x.origin==='scan'||/^(scan|new|verified):/.test(String(x.id||''))?'scan':'user',listedOn:isDay(x.listedOn)?x.listedOn:null,auctionEnds:isDay(x.auctionEnds)?x.auctionEnds:null,auction:x.auction===true,priceNet:x.priceNet===true};
+ for(const k of ['issues','info']){const l=strList(x[k]);if(l)out[k]=l;else delete out[k]}
+ if(!['ok','check'].includes(x.status))delete out.status;
+ if(typeof x.ok!=='boolean')delete out.ok;
+ for(const k of ['hidden','seedId','expired'])delete out[k];
+ return out;
+}
+const inBudget=p=>p===''||p===null||p===undefined||(Number(p)>=28000&&Number(p)<=33000);
+function sanitizeState(raw){
+ const base=fresh(),seen=new Set();
+ // Wpisy z modeli spoza listy (np. osobowe Qubo z dawnych wersji) zostają w pamięci, tylko są ukryte w widoku.
+ const offers=(Array.isArray(raw?.offers)?raw.offers:[]).filter(x=>x&&typeof x==='object'&&typeof x.id==='string'&&x.id.length<=160&&typeof x.model==='string'&&sourceLinks(x).length&&!seen.has(x.id)&&seen.add(x.id)).map(normalizeOffer);
+ const keepIds=new Set([...offers.map(x=>x.id),...SEARCHES.map(x=>x.id),...SCAN_CARS.map(x=>x.id)]);
+ const ids=v=>[...new Set((Array.isArray(v)?v:[]).filter(x=>typeof x==='string'&&keepIds.has(x)))];
+ const favorites=ids(raw?.favorites),hidden=ids(raw?.hidden),selected=ids(raw?.selected).filter(x=>!hidden.includes(x)),p=raw?.prefs||{};
+ // Filtr „Zaznaczone” bez zaznaczonych aut pokazałby pustą listę — wtedy wracamy do „Wszystkie”.
+ const baseOk=['all','new','ok','check','fav','mine','sel'].includes(p.base)&&!(p.base==='sel'&&!selected.length);
+ const packs=(Array.isArray(raw?.packs)?raw.packs:[]).filter(x=>x===PACK_ID).slice(0,1);
+ // Notatki do aut: { idAuta: { t: tekst, at: data ISO } } — trzymane osobno, więc nie zmieniają danych aut w bazie.
+ const notes={};const rn=raw?.notes;if(rn&&typeof rn==='object'&&!Array.isArray(rn))for(const [k,v] of Object.entries(rn)){if(!keepIds.has(k)||!v||typeof v.t!=='string')continue;const t=v.t.slice(0,NOTE_MAX).trim();if(t)notes[k]={t,at:typeof v.at==='string'?v.at.slice(0,40):''}}
+ return {offers,favorites,hidden,selected,packs,notes,prefs:{model:['all',...MODELS.map(x=>x.id)].includes(p.model)?p.model:base.prefs.model,region:'all',time:['all','today'].includes(p.time)?p.time:base.prefs.time,base:baseOk?p.base:base.prefs.base,sort:['year','new','price','km'].includes(p.sort)?p.sort:base.prefs.sort,routeStart:typeof p.routeStart==='string'?str(p.routeStart,80):base.prefs.routeStart,routeBack:p.routeBack===true}};
+}
+function load(){try{const o=JSON.parse(localStorage.getItem(STORE));return o&&typeof o==='object'?sanitizeState(o):fresh()}catch{return fresh()}}
+let state=load(),view='base',partIndex=0,toastTimer;
+function persist(){try{localStorage.setItem(STORE,JSON.stringify(state))}catch{toast('Pamięć przeglądarki jest wyłączona. Pobierz kopię JSON.',true)}}
+function toast(s,error=false){const e=$('toast');e.textContent=s;e.classList.toggle('error',error);e.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('show'),5000)}
+const isFav=id=>state.favorites.includes(id);
+function validCargo(x){return MODELS.some(m=>m.id===x?.model)}
+const visibleOffers=()=>state.offers.filter(validCargo);
+const knownQueries=()=>state.favorites.map(id=>SEARCHES.find(x=>x.id===id)).filter(Boolean);
+// ===== Jedna baza aut: auta ze skanu + auta dodane przez użytkownika; ♥ i „Ukryj” to tylko znaczniki =====
+const urlsOf=x=>sourceLinks(x).map(s=>s.url);
+const sameCar=(a,b)=>{const u=new Set(urlsOf(a));return urlsOf(b).some(v=>u.has(v))};
+function mergeLinks(a,b){const seen=new Set(),out=[];for(const s of [...sourceLinks(a),...sourceLinks(b)])if(!seen.has(s.url)){seen.add(s.url);out.push(s)}return out}
+function baseAll(){
+ const out=[];
+ for(const o of visibleOffers()){
+  // Zapisane auto, które jest też w skanie (ten sam id lub link), pokazujemy raz: dane i notatki użytkownika + ocena ze skanu.
+  const seed=SCAN_CARS.find(s=>s.id===o.id)||SCAN_CARS.find(s=>sameCar(s,o));
+  out.push(seed?{...seed,...o,title:o.title||seed.title,price:o.price||seed.price,year:o.year||seed.year,km:o.km||seed.km,town:o.town||seed.town,links:mergeLinks(o,seed),accidentFree:o.accidentFree||seed.accidentFree,listedOn:o.listedOn||seed.listedOn,listingPublishedAt:o.listingPublishedAt||seed.listingPublishedAt,status:seed.status,issues:seed.issues,info:seed.info,auction:seed.auction,priceNet:seed.priceNet,auctionEnds:seed.auctionEnds,seedId:seed.id}:{...o});
+ }
+ for(const s of SCAN_CARS)if(!out.some(e=>e.seedId===s.id||e.id===s.id))out.push({...s});
+ for(const e of out){const gone=urlsOf(e).find(u=>EXPIRED_URLS.has(u));if(gone)e.expired=EXPIRED_URLS.get(gone);e.hidden=state.hidden.includes(e.id)||(!!e.seedId&&state.hidden.includes(e.seedId))}
+ return out;
+}
+const baseItems=()=>baseAll().filter(e=>!e.hidden);
+const entryFav=e=>isFav(e.id)||(!!e.seedId&&isFav(e.seedId));
+const realFavs=()=>baseItems().filter(entryFav);
+const todayPL=()=>{try{const s=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());if(/^\d{4}-\d\d-\d\d$/.test(s))return s}catch{}return new Date().toISOString().slice(0,10)};
+const dayText=d=>d?`${d.slice(8,10)}.${d.slice(5,7)}.${d.slice(0,4)}`:'';
+function listedText(d){const n=Math.round((Date.parse(todayPL())-Date.parse(d))/86400000);const rel=n===0?'dziś':n===1?'wczoraj':n>1?`${n} dni temu`:n===-1?'jutro':`za ${-n} dni`;return `${dayText(d)} (${rel})`}
+// „Nowe 24 h”: dokładna godzina wystawienia (z portalu albo wpisana przez Ciebie) młodsza niż 24 h; sama data liczy się tylko, gdy to dzisiaj.
+const isNew24=e=>e.listingPublishedAt?dateWithin24h(e.listingPublishedAt):!!e.listedOn&&e.listedOn===todayPL();
+const timePL=iso=>new Date(iso).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',dateStyle:'short',timeStyle:'short'});
+function listedLine(e){if(e.listingPublishedAt)return `🕒 Wystawiono: ${timePL(e.listingPublishedAt)} (${agoText(e.listingPublishedAt)})${e.origin==='user'&&!e.seedId?' • data wpisana przez Ciebie':''}`;return e.listedOn?'🕒 Wystawiono: '+listedText(e.listedOn):''}
+function issuesOf(e){const list=Array.isArray(e.issues)?[...e.issues]:recentIssues(e);if(e.auctionEnds&&Date.parse(e.auctionEnds)<Date.parse(todayPL()))list.unshift('Aukcja zakończyła się '+dayText(e.auctionEnds));if(e.expired)list.unshift('Ogłoszenie zniknęło z portalu (sprawdzono '+dayText(e.expired)+')');return list}
+function statusOf(e){if(e.expired)return 'check';if(e.status==='ok'||e.status==='check')return e.status;if(typeof e.ok==='boolean')return e.ok?'ok':'check';return issuesOf(e).length?'check':'ok'}
+function priceText(e){if(!e.price)return '';const n=Number(e.price);return e.priceNet?`${n.toLocaleString('pl-PL')} zł netto (≈ ${Math.round(n*1.23).toLocaleString('pl-PL')} zł brutto + prowizja)`:`${n.toLocaleString('pl-PL')} zł`}
+// Auto ze skanu przy polubieniu kopiujemy do pamięci — polubienie przetrwa, nawet gdy kolejna wersja pliku będzie miała inny skan.
+const COPY_FIELDS=['id','type','title','model','year','price','km','town','listedOn','accidentFree','status','issues','info','links','auction','priceNet','auctionEnds','ok','listingPublishedAt','note','created'];
+function materialize(e){let o=state.offers.find(x=>x.id===e.id);if(!o){const c={origin:'scan',modelName:modelFor(e.model).name};for(const k of COPY_FIELDS)if(e[k]!==undefined&&e[k]!==null)c[k]=e[k];o=normalizeOffer(c);state.offers.push(o)}return o}
+function toggleLike(e){if(entryFav(e)){state.favorites=state.favorites.filter(x=>x!==e.id&&x!==e.seedId);return false}materialize(e);state.favorites.push(e.id);state.hidden=state.hidden.filter(x=>x!==e.id&&x!==e.seedId);return true}
+// Jednorazowo: auta z paczki trafiają do polubionych (i wracają, jeśli były ukryte).
+function applyPack(){if(state.packs.includes(PACK_ID))return 0;let n=0;const all=baseAll();for(const id of PACK_IDS){const e=all.find(x=>x.id===id||x.seedId===id);if(!e)continue;state.hidden=state.hidden.filter(x=>x!==e.id&&x!==e.seedId);if(!entryFav(e)){materialize(e);state.favorites.push(e.id);n++}}state.packs.push(PACK_ID);persist();return n}
+// ===== Notatki w polubionych (📝): prywatne, zostają w tej przeglądarce i w kopii JSON; nie trafiają do wiadomości WhatsApp =====
+const noteOf=e=>state.notes[e.id]||(e.seedId?state.notes[e.seedId]:null)||null;
+function setNote(e,text){const t=String(text||'').slice(0,NOTE_MAX).trim();if(e.seedId)delete state.notes[e.seedId];if(t)state.notes[e.id]={t,at:new Date().toISOString()};else delete state.notes[e.id]}
+function noteBox(e){
+ const wrap=node('div');const n=noteOf(e);
+ const edit=()=>{const box=node('div','noteBox');const head=node('div','noteHead');head.append(node('span','','📝 Twoja notatka'),node('span','',`do ${NOTE_MAX} znaków`));
+  const ta=node('textarea');ta.value=n?n.t:'';ta.maxLength=NOTE_MAX;ta.placeholder='Np. dzwoniłem 12.11 — sprzedawca zejdzie do 30 tys., oglądanie sobota 10:00, zapytać o rozrząd…';ta.dataset.focusKey='note:'+e.id;ta.setAttribute('aria-label','Notatka: '+(e.title||modelFor(e.model).name));
+  const btns=node('div','noteBtns'),save=node('button','primary','Zapisz notatkę'),cancel=node('button','ghost','Anuluj');save.type=cancel.type='button';
+  const doSave=()=>{setNote(e,ta.value);persist();render();toast(ta.value.trim()?'Zapisano notatkę 📝':'Usunięto notatkę.')};
+  save.addEventListener('click',doSave);cancel.addEventListener('click',()=>wrap.replaceChildren(view()));
+  ta.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey)){ev.preventDefault();doSave()}else if(ev.key==='Escape'){ev.preventDefault();wrap.replaceChildren(view())}});
+  btns.append(save,cancel);if(n){const del=node('button','ghost','Usuń notatkę');del.type='button';del.addEventListener('click',()=>{if(!confirm('Usunąć notatkę do tego auta?'))return;setNote(e,'');persist();render();toast('Usunięto notatkę.')});btns.append(del)}
+  box.append(head,ta,btns);wrap.replaceChildren(box);ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length)};
+ const view=()=>{if(!n){const b=node('button','ghost noteAdd','📝 Dodaj notatkę');b.type='button';b.addEventListener('click',edit);return b}
+  const box=node('div','noteBox'),head=node('div','noteHead');head.append(node('span','','📝 Twoja notatka'+(n.at?' • '+timePL(n.at):'')));const b=node('button','ghost','Edytuj');b.type='button';b.style.padding='4px 10px';b.addEventListener('click',edit);head.append(b);box.append(head,node('p','noteText',n.t));return box};
+ wrap.append(view());return wrap}
+function hideEntry(e){state.favorites=state.favorites.filter(x=>x!==e.id&&x!==e.seedId);setSel(e,false);for(const id of [e.id,e.seedId])if(id&&!state.hidden.includes(id))state.hidden.push(id)}
+// ===== Zaznaczanie kilku aut (☑): wspólna wiadomość WhatsApp do wybranej osoby i trasa w Mapach Google =====
+// Zaznaczenie to osobny znacznik niż ♥ — można zaznaczyć dowolne auta, także niepolubione.
+const isSel=e=>state.selected.includes(e.id)||(!!e.seedId&&state.selected.includes(e.seedId));
+const selItems=()=>sortBase(baseItems().filter(isSel),state.prefs.sort);
+function setSel(e,on){state.selected=state.selected.filter(x=>x!==e.id&&x!==e.seedId);if(on)state.selected.push(e.id)}
+const autWord=n=>n===1?'auto':n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'auta':'aut';
+let selPart=0,lastShown=[];
+// Przybliżone współrzędne miejscowości — tylko do ułożenia kolejności przystanków (adres i tak wyszukują Mapy Google).
+const TOWN_GEO={'gliwice':[50.29,18.67],'katowice':[50.26,19.02],'zabrze':[50.32,18.79],'bytom':[50.35,18.92],'tychy':[50.12,18.99],'rybnik':[50.10,18.54],'sosnowiec':[50.29,19.10],'ruda śląska':[50.26,18.86],'mikołów':[50.17,18.90],'pyskowice':[50.40,18.63],'knurów':[50.22,18.67],'racibórz':[50.09,18.22],'częstochowa':[50.81,19.12],'bielsko-biała':[49.82,19.04],'jaworzno':[50.20,19.27],'dąbrowa górnicza':[50.32,19.19],'imielin':[50.15,19.18],'tarnowskie góry':[50.44,18.86],'kędzierzyn-koźle':[50.35,18.23],'mysłowice':[50.24,19.14],'chorzów':[50.30,18.95],'żory':[50.05,18.70],'cieszyn':[49.75,18.63],
+ 'pszczyna':[49.98,18.95],'wodzisław śląski':[50.00,18.46],'jastrzębie-zdrój':[49.96,18.60],'siemianowice śląskie':[50.33,19.03],'piekary śląskie':[50.38,18.94],'świętochłowice':[50.30,18.92],'czeladź':[50.32,19.08],'będzin':[50.33,19.13],'zawiercie':[50.49,19.42],'lubliniec':[50.67,18.68],'kłobuck':[50.90,18.94],'myszków':[50.58,19.33],'oświęcim':[50.03,19.21],'chrzanów':[50.14,19.40],'olkusz':[50.28,19.56],'strzelce opolskie':[50.51,18.30],'nysa':[50.47,17.33],'brzeg':[50.86,17.47],'kluczbork':[50.97,18.22],'żywiec':[49.69,19.19],'skoczów':[49.80,18.79],'czechowice-dziedzice':[49.91,19.01],'łaziska górne':[50.15,18.84],'orzesze':[50.15,18.78],'czerwionka-leszczyny':[50.15,18.68],'toszek':[50.45,18.52],'wadowice':[49.88,19.49],'myślenice':[49.83,19.94],'bochnia':[49.97,20.43],'nowy targ':[49.48,20.03],'zakopane':[49.30,19.95],'miechów':[50.36,20.03],
+ 'proszowice':[50.19,20.29],'daleszyce':[50.80,20.81],'barcin':[52.87,17.95],'kraków':[50.06,19.94],'oława':[50.95,17.29],'kościerzyna':[54.12,17.98],'wrocław':[51.11,17.03],'łódź':[51.76,19.46],'białystok':[53.13,23.16],'warszawa':[52.23,21.01],'tarnobrzeg':[50.57,21.68],'blękwit':[53.40,17.12],'żółwin':[52.12,20.75],'wieliczka':[49.99,20.06],'nadarzyn':[52.10,20.81],'ciechanów':[52.88,20.62],'pobiedziska':[52.48,17.29],'sochaczew':[52.23,20.24],'gniezno':[52.54,17.60],'nowa wieś rzeczna':[53.95,18.58],'miłocice':[50.25,20.05],'grudziądz':[53.48,18.75],'włocławek':[52.65,19.07],'paczkowo':[52.37,17.12],'ostrów wielkopolski':[51.65,17.81],'kicin':[52.47,17.00],'gorzów wielkopolski':[52.73,15.24],'sędziszów małopolski':[50.07,21.70],'staszów':[50.56,21.17],'rawa mazowiecka':[51.76,20.25],'sanok':[49.56,22.21],'zamość':[50.72,23.25],'kielce':[50.87,20.63],'poznań':[52.41,16.93],'gołaczewy':[50.36,19.74],'łochów':[52.53,21.68],'lublin':[51.25,22.57],'opole':[50.67,17.93],'grójec':[51.87,20.87],'radomsko':[51.07,19.45],'chyżne':[49.42,19.66],
+ 'rzeszów':[50.04,22.00],'tarnów':[50.01,20.99],'nowy sącz':[49.62,20.70],'radom':[51.40,21.15],'gdańsk':[54.35,18.65],'gdynia':[54.52,18.53],'szczecin':[53.43,14.55],'bydgoszcz':[53.12,18.01],'toruń':[53.01,18.60],'olsztyn':[53.78,20.49],'kalisz':[51.76,18.09],'legnica':[51.21,16.16],'zielona góra':[51.94,15.51],'piotrków trybunalski':[51.41,19.70],'stalowa wola':[50.58,22.05],'płock':[52.55,19.70],'siedlce':[52.17,22.29],'koszalin':[54.19,16.17],'słupsk':[54.46,17.03],'elbląg':[54.16,19.40],'leszno':[51.84,16.57],'konin':[52.22,18.25],'piła':[53.15,16.74],'jelenia góra':[50.90,15.73],'wałbrzych':[50.77,16.28],'sokołów podlaski':[52.41,22.25],'tuchola':[53.58,17.86],'pass':[52.21,20.58],'słomczyn':[52.05,21.09],
+ 'mielec':[50.29,21.42],'przemyśl':[49.78,22.77],'krosno':[49.69,21.77],'jasło':[49.75,21.47],'dębica':[50.05,21.41],'puławy':[51.42,21.97],'chełm':[51.14,23.47],'biała podlaska':[52.03,23.12],'łomża':[53.18,22.06],'suwałki':[54.10,22.93],'ostrołęka':[53.08,21.58],'skierniewice':[51.96,20.15],'tomaszów mazowiecki':[51.53,20.01],'sieradz':[51.60,18.73],'bełchatów':[51.37,19.36],'pabianice':[51.66,19.35],'inowrocław':[52.80,18.26],'tczew':[54.09,18.78],'starogard gdański':[53.97,18.53],'wejherowo':[54.61,18.24],'chojnice':[53.70,17.56],'złotów':[53.36,17.04],'stargard':[53.34,15.05],'kołobrzeg':[54.18,15.58],'głogów':[51.66,16.08],'lubin':[51.40,16.20],'bolesławiec':[51.26,15.57],'świdnica':[50.84,16.49],'kłodzko':[50.44,16.66],'ostrowiec świętokrzyski':[50.93,21.39],'starachowice':[51.04,21.07],'skarżysko-kamienna':[51.11,20.86],'sandomierz':[50.68,21.75],'jędrzejów':[50.64,20.30],'pruszków':[52.17,20.80],'piaseczno':[52.08,21.02],'legionowo':[52.40,20.93],'otwock':[52.11,21.26],'mińsk mazowiecki':[52.18,21.56],'ełk':[53.83,22.36],'iława':[53.60,19.57]};
+const townName=t=>String(t||'').replace(/\([^)]*\)/g,'').split(',')[0].trim();
+// „Warszawa Wola” → „warszawa”: przy nieznanej nazwie próbujemy krótszej.
+function geoOf(t){const w=townName(t).toLowerCase().split(/\s+/).filter(Boolean);while(w.length){const k=w.join(' '),g=TOWN_GEO[k]||TOWN_GEO[k.replace(/ /g,'-')];if(g)return g;w.pop()}return null}
+function placeOf(e){const t=String(e.town||'').trim();if(!t)return '';const m=t.match(/^(.*?)\s*\(([^)]+)\)\s*$/);return m?`${m[1]}, ${m[2]}, Polska`:/,|polska|poland/i.test(t)?t:`${t}, Polska`}
+function distKm(a,b){const r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return 12742*Math.asin(Math.min(1,Math.sqrt(h)))}
+function pathLen(start,list,back){let s=0,prev=start;for(const x of list){if(prev)s+=distKm(prev,x.geo);prev=x.geo}if(back&&start&&prev)s+=distKm(prev,start);return s}
+// Kolejność przystanków: najbliższy sąsiad + poprawki 2-opt (z grubsza najkrótsza trasa). Miejscowości bez współrzędnych idą na koniec.
+function orderStops(start,stops,back){
+ const known=stops.filter(s=>s.geo),unknown=stops.filter(s=>!s.geo);
+ const nn=(from,rest)=>{const out=[],left=rest.slice();let cur=from;while(left.length){let bi=0;if(cur){let bd=Infinity;left.forEach((s,i)=>{const d=distKm(cur,s.geo);if(d<bd){bd=d;bi=i}})}const [s]=left.splice(bi,1);out.push(s);cur=s.geo}return out};
+ let best;
+ if(start)best=nn(start,known);
+ else{let bl=Infinity;known.forEach((f,i)=>{const cand=[f,...nn(f.geo,known.filter((_,j)=>j!==i))],l=pathLen(null,cand,false);if(l<bl){bl=l;best=cand}});best=best||[]}
+ // 2-opt: odwrócenie odcinka i..j zmienia tylko dwie krawędzie, więc liczymy samą różnicę długości.
+ const g=i=>i<0?start:i>=best.length?(back?start:null):best[i].geo,d=(a,b)=>a&&b?distKm(a,b):0;
+ for(let pass=0,improved=true;improved&&pass<100;pass++){improved=false;
+  for(let i=0;i<best.length-1;i++)for(let j=i+1;j<best.length;j++){const a=g(i-1),b=g(i),c=g(j),e=g(j+1);if(d(a,c)+d(b,e)<d(a,b)+d(c,e)-0.01){best=[...best.slice(0,i),...best.slice(i,j+1).reverse(),...best.slice(j+1)];improved=true}}}
+ return [...best,...unknown];
+}
+const MAX_STOPS=10; // Mapy Google: cel + do 9 przystanków pośrednich w jednym linku
+function routeFor(items){
+ const groups=new Map(),noPlace=[];
+ for(const e of items){const pl=placeOf(e);if(!pl){noPlace.push(e);continue}const k=pl.toLowerCase();if(!groups.has(k))groups.set(k,{place:pl,label:townName(e.town),geo:geoOf(e.town),n:0});groups.get(k).n++}
+ const startText=str(state.prefs.routeStart,80),back=state.prefs.routeBack&&!!startText,startGeo=startText?geoOf(startText):null;
+ const ordered=orderStops(startGeo,[...groups.values()],back),limit=back?MAX_STOPS-1:MAX_STOPS;
+ const stops=ordered.slice(0,limit),cut=ordered.slice(limit);
+ if(!stops.length)return {url:'',stops,cut,noPlace,startText,back};
+ const origin=startText?(/,/.test(startText)?startText:startText+', Polska'):'';
+ const dest=back?origin:stops[stops.length-1].place,way=(back?stops:stops.slice(0,-1)).map(s=>s.place);
+ const q=new URLSearchParams({api:'1'});if(origin)q.set('origin',origin);q.set('destination',dest);if(way.length)q.set('waypoints',way.join('|'));q.set('travelmode','driving');
+ return {url:'https://www.google.com/maps/dir/?'+q.toString(),stops,cut,noPlace,startText,back};
+}
+function routeText(r){
+ const notes=[];if(r.cut.length)notes.push(`poza trasą (limit ${MAX_STOPS} przystanków w Mapach Google): ${r.cut.map(s=>s.label).join(', ')}`);if(r.noPlace.length)notes.push(`${r.noPlace.length} ${autWord(r.noPlace.length)} bez miejscowości (np. aukcje)`);
+ if(!r.stops.length)return 'Trasa: zaznaczone auta nie mają miejscowości'+(r.noPlace.length?' (np. aukcje poleasingowe)':'')+'.';
+ const names=r.stops.map(s=>s.label+(s.n>1?` ×${s.n}`:''));const from=r.startText?townName(r.startText)||r.startText:'Twoja lokalizacja';
+ return `🗺️ ${from} → ${names.join(' → ')}${r.back?' → '+from:''}${notes.length?' • '+notes.join(' • '):''}`;
+}
+// Krótki opis auta do wiadomości dla innej osoby: najważniejsze dane i link.
+function formatShort(e,i){const facts=[priceText(e)+(e.auction?' — aukcja':''),e.year?e.year+' r.':'',e.km?Number(e.km).toLocaleString('pl-PL')+' km':'',e.town||''].filter(Boolean).join(' • ');const lines=[`${i}. ${e.title||modelFor(e.model).name}`];if(facts)lines.push(facts);if(statusOf(e)!=='ok'){const iss=issuesOf(e);if(iss.length)lines.push('Do sprawdzenia: '+iss[0]+(iss.length>1?` (i ${iss.length-1} więcej)`:''))}sourceLinks(e).forEach(s=>lines.push(s.url));return lines.join('\n')}
+const SEL_HEAD='Cześć! Zobacz te auta',SEL_FOOT='Co o nich myślisz?';
+const selParts=(max=3200)=>waPartsFor(selItems(),SEL_HEAD,SEL_FOOT,formatShort,max);
+// wa.me bez numeru: WhatsApp sam pyta, do kogo (osoba albo grupa) wysłać gotową wiadomość.
+const waAny=m=>'https://wa.me/?text='+encodeURIComponent(m);
+function fitSelPad(){const bar=$('selBar');if(!bar.classList.contains('hidden'))document.body.style.setProperty('--selPad',(bar.offsetHeight+20)+'px')}
+function updateSelVisible(){const b=$('selVisible'),n=lastShown.length,all=n>0&&lastShown.every(isSel);b.textContent=all?`☐ Odznacz widoczne (${n})`:`☑ Zaznacz widoczne (${n})`;b.disabled=!n}
+function updateSelBar(){
+ const items=selItems(),n=items.length,show=n>0&&view==='base';
+ $('selBar').classList.toggle('hidden',!show);document.body.classList.toggle('hasSel',show);
+ txt('selCount',`${n} ${autWord(n)}`);
+ const chip=document.querySelector('[data-count="sel"]');if(chip)chip.textContent=items.filter(e=>state.prefs.model==='all'||e.model===state.prefs.model).length;
+ const parts=selParts();selPart=Math.min(selPart,Math.max(parts.length-1,0));
+ const w=$('selWhats');w.href=parts.length?waAny(parts[selPart]):'https://wa.me/';w.textContent=parts.length>1?`🟢 WhatsApp — część ${selPart+1} z ${parts.length}`:'🟢 WhatsApp — wybierz, komu';
+ w.title=parts.length>1?`Lista jest długa: ${parts.length} wiadomości. Po wysłaniu wróć tu po kolejną część.`:'Otworzy WhatsApp z gotową wiadomością — wybierasz osobę lub grupę';
+ const r=routeFor(items),m=$('selMap');m.href=r.url||'https://www.google.com/maps';m.classList.toggle('disabled',!r.url);m.setAttribute('aria-disabled',String(!r.url));
+ m.textContent=r.url?`🗺️ Trasa w Mapach Google (${r.stops.length} ${r.stops.length===1?'miejsce':r.stops.length<5?'miejsca':'miejsc'})`:'🗺️ Trasa w Mapach Google';
+ const rt=routeText(r);txt('selRoute',rt);$('selRoute').title=rt;
+ $('selShow').textContent=state.prefs.base==='sel'?'↩ Wszystkie':'👁 Pokaż';
+ const rs=$('routeStart'),rb=$('routeBack');if(document.activeElement!==rs)rs.value=state.prefs.routeStart;rb.checked=state.prefs.routeBack;
+ // Powrót potrzebuje konkretnego miejsca startu — do „aktualnej lokalizacji” link Map nie umie wrócić.
+ rb.disabled=!r.startText;rb.parentElement.title=r.startText?'':'Wpisz miejscowość startu, żeby wrócić na start';
+ fitSelPad();
+}
+function searchUrl(item){return state.prefs.time==='today'&&item.newest?item.newest:item.url}
+function filteredSearches(){return SEARCHES.filter(x=>(state.prefs.model==='all'||x.model===state.prefs.model)&&(state.prefs.region==='all'||x.region===state.prefs.region||x.region==='all'))}
+function txt(name,val){$(name).textContent=val}
+function updateFilters(){const mode=state.prefs.time;$('allModeBtn').setAttribute('aria-pressed',String(mode==='all'));$('todayModeBtn').setAttribute('aria-pressed',String(mode==='today'));$('timeMode').value=mode;$('modelFilter').value=state.prefs.model;$('regionFilter').value=state.prefs.region;txt('filterHint',mode==='today'?'Tryb „Najnowsze”: linki OLX, OTOMOTO i Allegro są posortowane od najnowszych ogłoszeń. Datę dodania sprawdź przy samochodzie — odświeżone ogłoszenia też trafiają na górę.':'Tryb „Wszystkie”: każdy przycisk otwiera bezpośrednio wyniki wybranego portalu. Sprawdź jego filtry ceny, rocznika i bezwypadkowości.');}
+function anchor(url,label,klass='actual'){const a=node('a',klass,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function renderSearch(){const holder=$('searchCards');holder.replaceChildren();const items=filteredSearches();let activeGroup='';for(const m of MODELS){const group=items.filter(x=>x.model===m.id);if(!group.length)continue;if(state.prefs.model==='all'&&activeGroup!==m.group){activeGroup=m.group;holder.append(node('h2','familyHeading',m.group==='small'?'🚐 Małe furgony — Fiorino, Nemo, Bipper':'🚚 Kompaktowe krótkie — Partner, Kangoo, Citan'));}const card=node('article','modelCard');const h=node('div','modelHeader');const left=node('div','modelTop');left.append(node('div','modelGlyph',m.icon));const l=node('div');l.append(node('h3','',m.name),node('p','sub',m.kind));left.append(l);h.append(left,node('span','pill',`${group.length} linków`));card.append(h);const links=node('div','portalList');for(const it of group){const line=node('div','portalItem');const sorted=state.prefs.time==='today'&&SORTS_NEWEST.includes(it.pid);line.append(anchor(searchUrl(it),it.portal+(state.prefs.time==='today'?(sorted?' · najnowsze':' · ustaw sort.'):'')+' ↗','openLink'));links.append(line)}card.append(links);card.append(node('p','portalNote',state.prefs.time==='today'?'OLX, OTOMOTO i Allegro otwierają się od razu posortowane od najnowszych. Na pozostałych wybierz sortowanie „najnowsze” na stronie portalu.':'Link prowadzi do wyników danego portalu. Sprawdź stan auta, rocznik i filtry.'));holder.append(card)}txt('countInfo',`${items.length} oddzielnych linków do portali. ${state.prefs.time==='today'?'Ustaw filtr daty w otwartym portalu.':'Wszystkie = wyszukiwania na portalach.'}`);if(!items.length)holder.append(node('div','empty','Brak wyszukiwań dla tego zestawu filtrów.'))}
+function formatCar(item,i){const lines=[`${i?i+'. ':''}${item.title||modelFor(item.model).name}`];if(item.year)lines.push(`Rocznik: ${item.year}`);if(item.price)lines.push(`Cena: ${priceText(item)}${item.auction?' — aukcja, cena może wzrosnąć':inBudget(item.price)?'':' (poza budżetem 28–33 tys.)'}`);if(item.km)lines.push(`Przebieg: ${Number(item.km).toLocaleString('pl-PL')} km`);if(item.accidentFree)lines.push('Bezwypadkowy: wg sprzedawcy');if(item.town)lines.push(`Miejscowość: ${item.town}`);if(item.listingPublishedAt)lines.push(`Wystawiono: ${timePL(item.listingPublishedAt)}`);else if(item.listedOn)lines.push(`Wystawiono: ${dayText(item.listedOn)}`);if(item.auctionEnds)lines.push(`Koniec aukcji: ${dayText(item.auctionEnds)}`);const iss=issuesOf(item);if(iss.length)lines.push(`Do sprawdzenia: ${iss.join('; ')}`);if(Array.isArray(item.info)&&item.info.length)lines.push(`Info: ${item.info.join('; ')}`);if(item.note)lines.push(`Uwagi: ${item.note}`);sourceLinks(item).forEach((s,idx)=>lines.push(`Link ${idx+1} (${s.portal}): ${s.url}`));return lines.join('\n')}
+function waUrl(message){return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`}
+function waIndividual(item){return waUrl('Cześć! Znalazłem/am samochód przez AutoRadar:\n\n'+formatCar(item,0)+'\n\nSprawdź ogłoszenie.')}
+// Długą listę dzielimy na kilka wiadomości (link wa.me z bardzo długim tekstem potrafi się nie otworzyć).
+function waPartsFor(cars,head,foot,fmt=formatCar,max=3200){const sections=[];cars.forEach((c,i)=>{const t=fmt(c,i+1),last=sections.length-1;if(last>=0&&encodeURIComponent(sections[last]+'\n\n'+t).length<=max)sections[last]+='\n\n'+t;else sections.push(t)});return sections.map((t,i)=>`${head}${sections.length>1?` (${i+1}/${sections.length})`:''}\n\n${t}${foot?'\n\n'+foot:''}`)}
+function waParts(){return waPartsFor(realFavs(),'Cześć! Przesyłam polubione auta z AutoRadar','Linki pochodzą z ogłoszeń wskazanych przeze mnie.')}
+function clickableWhats(message,label){return anchor(waUrl(message),label,'mailButton')}
+// Po przerysowaniu listy przywraca fokus na ten sam przycisk (klawiatura / czytnik ekranu).
+function refocus(key){const el=[...document.querySelectorAll('[data-focus-key]')].find(x=>x.dataset.focusKey===key&&!x.closest('.hidden'));if(el)el.focus({preventScroll:true})}
+function likeButton(e){const fav=entryFav(e);const b=node('button','likeBtn',fav?'♥ Polubione':'♡ Polub');b.type='button';b.dataset.focusKey='like:'+e.id;b.setAttribute('aria-pressed',String(fav));b.title=fav?'Kliknij, aby usunąć z polubionych':'Dodaj do polubionych — do wysłania WhatsAppem';b.addEventListener('click',()=>{const now=toggleLike(e);persist();render();refocus(b.dataset.focusKey);toast(now?'Polubiono ❤️ — auto jest na liście do wysłania':'Usunięto z polubionych')});return b}
+// Pole „Zaznacz” na karcie: bez przerysowania listy (nie gubi miejsca na stronie), chyba że oglądasz filtr „Zaznaczone”.
+function pickBox(e,card){const l=node('label','pick'),c=node('input');c.type='checkbox';c.checked=isSel(e);c.dataset.focusKey='sel:'+e.id;c.setAttribute('aria-label','Zaznacz: '+(e.title||modelFor(e.model).name));
+ c.addEventListener('change',()=>{setSel(e,c.checked);persist();if(state.prefs.base==='sel'){render();refocus(c.dataset.focusKey)}else{card.classList.toggle('selCard',c.checked);updateSelBar();updateSelVisible()}});
+ l.append(c,document.createTextNode('Zaznacz'));return l}
+// Jedna karta dla każdego auta w bazie (dawniej osobne karty w „Sprawdzone”, „Samochody” i „Polubione”).
+function carCard(e){
+ const fav=entryFav(e),st=statusOf(e),issues=issuesOf(e),links=sourceLinks(e);
+ const card=node('article','resultCard carCard'+(fav?' favCard':'')+(st==='ok'?'':' checkCard')+(isSel(e)?' selCard':''));card.dataset.carId=e.id;
+ const head=node('div','carHead');head.append(node('h3','',e.title||modelFor(e.model).name),pickBox(e,card));card.append(head);
+ const p=node('div','pills');
+ p.append(node('span','pill '+(st==='ok'?'okBadge':'badBadge'),st==='ok'?'✅ Spełnia kryteria':'⚠️ Do sprawdzenia'));
+ if(isNew24(e))p.append(node('span','pill newBadge','🆕 Nowe 24 h'));
+ p.append(node('span','pill',e.auction?(links[0]?.portal==='CarArena'?'🏷️ Aukcja CarArena':'🏷️ Aukcja poleasingowa'):e.origin==='user'?'➕ Dodane przez Ciebie':e.pack?'📦 Z Twojej paczki 12.11':'🔎 Ze skanu portali'));
+ [modelFor(e.model).name,e.year?e.year+' r.':'',priceText(e),e.km?Number(e.km).toLocaleString('pl-PL')+' km':'',e.town||'',e.accidentFree?'Bezwypadkowy wg sprzedawcy':'',links.length>1?links.length+' portale':''].filter(Boolean).forEach(t=>p.append(node('span','pill',t)));
+ if(!e.auction&&!inBudget(e.price))p.append(node('span','pill pillWarn','⚠️ Poza budżetem 28–33 tys. zł'));
+ card.append(p);
+ const when=listedLine(e);if(when)card.append(node('p','cardMeta',when));
+ if(e.auctionEnds)card.append(node('p','cardMeta','⏳ Koniec aukcji: '+listedText(e.auctionEnds)));
+ if(issues.length){const ul=node('ul','issueList');issues.forEach(t=>ul.append(node('li','',t)));card.append(ul)}
+ (e.info||[]).forEach(t=>card.append(node('p','cardMeta','ℹ️ '+t)));
+ if(e.note)card.append(node('p','cardMeta','💬 '+e.note));
+ // Notatka: przy polubionych zawsze (przycisk „Dodaj notatkę”); przy pozostałych tylko, gdy już jakąś zapisano.
+ if(fav||noteOf(e))card.append(noteBox(e));
+ const box=node('div','recentDirectLinks');links.forEach(src=>box.append(anchor(src.url,`🔗 Otwórz ogłoszenie — ${/\./.test(src.portal)?portalName(src.url):src.portal} ↗`,'openLink')));card.append(box);
+ const actions=node('div','resultActions');actions.append(likeButton(e),anchor(waIndividual(e),'🟢 Wyślij to auto','mailButton'));
+ // Własne auto można usunąć; auto ze skanu tylko ukryć (wraca jednym kliknięciem z listy „Ukryte auta”).
+ const own=e.origin==='user'&&!e.seedId;
+ const del=node('button','ghost',own?'Usuń':'Ukryj');del.type='button';del.title=own?'Usuń auto z bazy':'Ukryj auto — przywrócisz je na dole listy';
+ del.addEventListener('click',()=>{if(own){if(!confirm('Usunąć to auto z bazy wraz z połączonymi linkami?'))return;state.offers=state.offers.filter(x=>x.id!==e.id);state.favorites=state.favorites.filter(x=>x!==e.id);setSel(e,false);toast('Usunięto auto z bazy.')}else{hideEntry(e);toast('Ukryto auto. Przywrócisz je na dole listy („Ukryte auta”).')}persist();render()});
+ actions.append(del);card.append(actions);return card}
+function checkedAgo(iso){const t=new Date(iso).getTime();if(!Number.isFinite(t))return 'Data sprawdzenia nieznana';const h=Math.max(0,Math.floor((Date.now()-t)/3600000));const when=new Date(t).toLocaleString('pl-PL',{timeZone:'Europe/Warsaw',dateStyle:'short',timeStyle:'short'});const ago=h<1?'przed chwilą':h<48?`${h} godz. temu`:`${Math.floor(h/24)} dni temu`;return `Sprawdzono: ${when} (${ago})${h>=72?' — dane mogą być nieaktualne':''}`}
+function dateWithin24h(iso){if(!iso)return false;const at=new Date(iso).getTime(),now=Date.now();return Number.isFinite(at)&&at<=now&&now-at<86400000}
+function agoText(iso){const h=(Date.now()-new Date(iso).getTime())/3600000;if(!Number.isFinite(h))return '';return h<1?'przed chwilą':h<48?`${Math.floor(h)} godz. temu`:`${Math.floor(h/24)} dni temu`}
+// Dla aut dodanych ręcznie braki wyliczamy automatycznie; migawka ma własną listę „issues”.
+function recentIssues(item){if(Array.isArray(item.issues))return item.issues;const out=[];if(!item.price)out.push('Brak ceny');else if(!inBudget(item.price))out.push('Cena poza budżetem 28–33 tys. zł');if(!item.accidentFree)out.push('Brak deklaracji bezwypadkowości');return out}
+// Panel „Szukaj nowych ogłoszeń” w bazie (dawniej dolna część zakładki „Nowe 24h”): portale od najnowszych, aukcje i salony.
+function renderNewestLinks(){
+  const modelOk=x=>state.prefs.model==='all'||state.prefs.model===x.model;
+  const links=$('recentPortalLinks');links.replaceChildren();
+  MODELS.filter(m=>modelOk({model:m.id})).forEach(m=>{const group=node('div','modelCard');group.append(node('h3','',m.icon+' '+m.name));const list=node('div','recentPortals');PORTALS.forEach(p=>{
+    const one=SEARCHES.find(x=>x.model===m.id&&x.pid===p.id);if(!one)return;const sorted=SORTS_NEWEST.includes(p.id);
+    const a=anchor(one.newest,p.name+(sorted?' · najnowsze':' · ustaw sort.')+' ↗','openLink');a.title=sorted?'Wyniki posortowane od najnowszych':'Po otwarciu wybierz sortowanie „najnowsze”';list.append(a);
+  });group.append(list);links.append(group)});
+  const lease=$('recentLeaseLinks');lease.replaceChildren();LEASING_SOURCES.forEach(x=>lease.append(anchor(x.url,x.name+(x.access==='business'?' · tylko firmy':'')+' ↗','openLink')));
+  const dealers=$('recentDealerLinks');dealers.replaceChildren();DEALER_SOURCES.filter(x=>x.url).forEach(x=>{dealers.append(anchor(x.url,x.name+' ↗','openLink'));(x.extra||[]).forEach(l=>dealers.append(anchor(l.url,x.name.split(' —')[0]+': '+l.label.replace(/^\S+\s/,''),'openLink')))});
+}
+
+function matchesFilter(e,f){return f==='all'||(f==='new'&&isNew24(e))||(f==='ok'&&statusOf(e)==='ok')||(f==='check'&&statusOf(e)==='check')||(f==='fav'&&entryFav(e))||(f==='mine'&&e.origin==='user')||(f==='sel'&&isSel(e))}
+function sortKey(e,k){if(k==='new'){const d=e.listingPublishedAt||e.listedOn;return d?-Date.parse(d):Infinity}if(k==='price')return e.price?Number(e.price)*(e.priceNet?1.23:1):Infinity;if(k==='km')return e.km!==''&&e.km!=null?Number(e.km):Infinity;return -(Number(e.year)||0)}
+function sortBase(list,k){return list.sort((a,b)=>(sortKey(a,k)-sortKey(b,k))||((Number(b.year)||0)-(Number(a.year)||0))||(Number(statusOf(b)==='ok')-Number(statusOf(a)==='ok'))||((Number(a.price)||1e9)-(Number(b.price)||1e9)))}
+function renderBase(){
+ const all=baseAll(),items=all.filter(e=>!e.hidden),f=state.prefs.base;
+ const pool=items.filter(e=>state.prefs.model==='all'||e.model===state.prefs.model);
+ document.querySelectorAll('[data-count]').forEach(s=>{s.textContent=pool.filter(e=>matchesFilter(e,s.dataset.count)).length});
+ document.querySelectorAll('[data-base-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.baseFilter===f)));
+ $('baseSort').value=state.prefs.sort;
+ const shown=sortBase(pool.filter(e=>matchesFilter(e,f)),state.prefs.sort);
+ const holder=$('baseResults');holder.replaceChildren();shown.forEach(e=>holder.append(carCard(e)));lastShown=shown;updateSelVisible();
+ if(!shown.length){const box=node('div','empty');const m=f==='sel'?['☑','Nic nie jest zaznaczone','Zaznacz auta polem „Zaznacz” na kartach albo przyciskiem „☑ Zaznacz polubione”.']:f==='new'?['🕒','Brak aut wystawionych w ostatnich 24 h','Baza to migawka ze skanu z 12.11.2026 i sama się nie odświeża. Najnowsze ogłoszenia otworzysz linkami „Szukaj nowych ogłoszeń” pod listą.']:f==='fav'?['♡','Brak polubionych aut','Kliknij „♡ Polub” przy aucie. Polubione trafią tutaj i do wiadomości WhatsApp.']:f==='mine'?['➕','Nie dodałeś jeszcze własnych aut','Kliknij „➕ Dodaj auto z linku do ogłoszenia” powyżej i wklej adres.']:['🔎','Brak aut dla tych filtrów','Zmień model albo filtr powyżej.'];box.append(node('div','',m[0]),node('strong','',m[1]),node('div','',m[2]));holder.append(box)}
+ txt('baseShown',(f==='sel'?`☑ Zaznaczone: ${shown.length} ${autWord(shown.length)}. Wszystkie auta pokażesz przyciskiem „Wszystkie”.`:f==='new'?`🕒 Nowe 24 h: ${shown.length} aut wystawionych w ciągu ostatnich 24 godzin (godzina z portalu albo wpisana przez Ciebie). Skan nie odświeża się sam — na żywo sprawdzisz to linkami „Szukaj nowych ogłoszeń” pod listą.`:`Pokazano ${shown.length} z ${items.length} aut w bazie.`)+(state.prefs.model==='all'?'':' Model: '+modelFor(state.prefs.model).name+'.'));
+ txt('baseChecked',`🔎 Skan portali: ${checkedAgo(BASE_CHECKED_AT).replace(/^Sprawdzono: /,'')}. OTOMOTO, OLX, Autoplac, Sprzedajemy, Gratka, Allegro Lokalnie i Poleasingowe.pl (z aukcjami PKO Leasing): ogłoszenia wystawione w ostatnich 14 dniach, 28–33 tys. zł, cała Polska. Allegro blokuje automatyczne sprawdzanie — przejrzyj je w zakładce „Portale”.`);
+ const hid=all.filter(e=>e.hidden);$('hiddenBox').classList.toggle('hidden',!hid.length);txt('hiddenCount',hid.length);
+ const hl=$('hiddenList');hl.replaceChildren();hid.forEach(e=>{const row=node('div','hiddenRow');row.append(node('span','',(e.title||modelFor(e.model).name)+(e.price?' • '+priceText(e):'')));const b=node('button','smallButton','Przywróć');b.type='button';b.addEventListener('click',()=>{state.hidden=state.hidden.filter(x=>x!==e.id&&x!==e.seedId);persist();render();toast('Przywrócono auto do bazy.')});row.append(b);hl.append(row)});
+ const choose=$('mergeOffer'),prev=choose.value;choose.replaceChildren(new Option('Nowe auto w bazie',''));sortBase(items.slice(),'year').forEach(e=>choose.add(new Option(`${e.title||modelFor(e.model).name} (${sourceLinks(e).length} link.)`,e.id)));if(items.some(e=>e.id===prev))choose.value=prev;
+ txt('favOfferCount',realFavs().length);const search=knownQueries();$('savedSearchBox').classList.toggle('hidden',!search.length);const list=$('savedSearchResults');list.replaceChildren();search.forEach(x=>{const a=node('div','resultCard');a.append(node('h3','',x.title),anchor(x.url,'Otwórz zapisane wyszukiwanie ↗'));const b=node('button','ghost','Usuń zakładkę');b.type='button';b.addEventListener('click',()=>{state.favorites=state.favorites.filter(i=>i!==x.id);persist();render()});a.append(node('div','resultActions'));a.lastChild.append(b);list.append(a)})}
+function updateShareAll(){const items=realFavs(),parts=waParts();partIndex=Math.min(partIndex,Math.max(parts.length-1,0));const a=$('whatsAll');a.href=parts.length?waUrl(parts[partIndex]):`https://wa.me/${PHONE}`;a.textContent=!parts.length?'🟢 Brak polubionych aut':parts.length===1?'🟢 WYŚLIJ POLUBIONE NA 604 091 180':`🟢 WYŚLIJ CZĘŚĆ ${partIndex+1} / ${parts.length}`;a.setAttribute('aria-disabled',String(!parts.length));txt('batchInfo',!items.length?'Kliknij „♡ Polub” przy aucie, żeby wysłać listę.':parts.length>1?`Lista zawiera ${items.length} aut i jest podzielona na ${parts.length} wiadomości. Po otwarciu WhatsApp wróć tutaj po kolejną część.`:`${items.length} aut w jednej wiadomości. WhatsApp poprosi o potwierdzenie wysyłki.`)}
+
+function renderDealers(){
+ const holder=$('dealerCards');holder.replaceChildren();
+ const scope=$('dealerScope').value;
+ const matches=DEALER_SOURCES.filter(x=>scope==='all'||x.area==='local'||(scope==='near'&&x.area==='online'));
+ $('dealerCount').textContent=matches.length+' z '+DEALER_SOURCES.length+' pozycji arkusza';
+ for(const x of matches){
+   const card=node('article','leaseCard');
+   const head=node('div','leaseTop');
+   head.append(node('h3','',x.name));
+   head.append(node('span','dealerStatus'+((x.badge.includes('Do weryfikacji')||x.badge.includes('Poza'))?' pending':''),x.badge));
+   card.append(head);
+   const meta=node('div','pills');meta.append(node('span','pill','📍 '+x.city));if(x.area==='outside')meta.append(node('span','pill','Poza Śląskiem'));if(x.area==='online')meta.append(node('span','pill','Online'));card.append(meta);
+   if(x.address&&x.address!=='Nie podano w wynikach'&&x.address!=='–')card.append(node('p','dealerMeta','Adres: '+x.address));
+   card.append(node('p','',x.note));
+   const actions=node('div','dealerContact');
+   if(x.url)actions.append(anchor(x.url,'🌐 Zobacz stronę i oferty ↗','openLink'));
+   (x.extra||[]).forEach(l=>actions.append(anchor(l.url,l.label,'openLink')));
+   if(x.phone){const phone=x.phone.replace(/[^\d+]/g,'');actions.append(anchor('tel:'+phone,'📞 '+x.phone,'openLink'))}
+   if(!x.url&&!x.phone)actions.append(node('p','leaseHint','Brak potwierdzonego adresu oferty i telefonu — nie udostępniam wymyślonego linku.'));
+   card.append(actions);
+   card.append(node('div','dealerFoot','Źródło: '+x.source+'. Dostępność auta sprawdź u sprzedawcy.'));
+   holder.append(card);
+ }
+}
+
+function renderLeasing(){
+  const buyer=$('leaseBuyer').value,holder=$('leasingCards');holder.replaceChildren();
+  const items=LEASING_SOURCES.filter(x=>buyer==='all'||buyer==='business'||x.access!=='business');
+  $('leaseCount').textContent=items.length+' źródeł dostępnych w wybranym widoku';
+  for(const x of items){
+    const card=node('article','leaseCard');
+    const top=node('div','leaseTop');
+    const h=node('h3','',x.name);const badge=node('span','leaseBadge '+(x.access==='business'?'b2b':'public'),x.access==='business'?'TYLKO FIRMY':x.access==='mixed'?'DOSTĘP SPRAWDŹ':'OSOBY PRYWATNE');
+    top.append(h,badge);card.append(top);
+    const tags=node('div','pills');tags.append(node('span','pill',x.group));if(x.local)tags.append(node('span','pill','📍 Śląskie / okolice'));card.append(tags);
+    card.append(node('p','',x.detail));card.append(node('p','leaseHint','ℹ️ '+x.hint));
+    const actions=node('div','leaseActions');actions.append(anchor(x.url,'Otwórz platformę ↗','openLink'));card.append(actions);holder.append(card)
+  }
+}
+function render(){updateFilters();renderDealers();renderLeasing();renderSearch();renderNewestLinks();renderBase();updateShareAll();updateSelBar();const n=baseItems().length;txt('baseCount',n);txt('baseStat',n);txt('favStat',realFavs().length)}
+function viewSet(v){const views=['base','search','leasing','dealers'];if(!views.includes(v))v='base';view=v;for(const name of views){const panel=$('view'+name[0].toUpperCase()+name.slice(1));panel.classList.toggle('hidden',name!==v);panel.setAttribute('aria-hidden',String(name!==v))}document.querySelectorAll('.tab').forEach(t=>{const selected=t.dataset.view===v;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1});$('filters').classList.toggle('hidden',!['search','base'].includes(v));$('timeMode').disabled=v!=='search';$('timeMode').parentElement.classList.toggle('hidden',v!=='search');$('regionFilter').parentElement.classList.add('hidden');document.querySelector('.modeGroup').classList.toggle('hidden',v!=='search');$('filterHint').classList.toggle('hidden',v!=='search');updateSelBar()}
+async function copyText(s){try{await navigator.clipboard.writeText(s);toast('Skopiowano do schowka.');return}catch{}const a=node('textarea');a.value=s;a.style.cssText='position:fixed;top:-9999px';document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();toast(ok?'Skopiowano do schowka.':'Przeglądarka zablokowała schowek.',!ok)}
+function setPref(k,v){state.prefs[k]=v;persist();render()}
+$('modelFilter').addEventListener('change',e=>setPref('model',e.target.value));$('regionFilter').addEventListener('change',e=>setPref('region',e.target.value));$('timeMode').addEventListener('change',e=>setPref('time',e.target.value));$('allModeBtn').addEventListener('click',()=>setPref('time','all'));$('todayModeBtn').addEventListener('click',()=>setPref('time','today'));
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>{t.id='tab-'+t.dataset.view;const p=$(t.getAttribute('aria-controls'));if(p){p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',t.id);p.removeAttribute('aria-label')}});
+for(const b of tabs){b.addEventListener('click',()=>viewSet(b.dataset.view));b.addEventListener('keydown',e=>{let i=tabs.indexOf(b);if(e.key==='ArrowRight'||e.key==='ArrowDown')i=(i+1)%tabs.length;else if(e.key==='ArrowLeft'||e.key==='ArrowUp')i=(i-1+tabs.length)%tabs.length;else if(e.key==='Home')i=0;else if(e.key==='End')i=tabs.length-1;else return;e.preventDefault();viewSet(tabs[i].dataset.view);tabs[i].focus()})}
+$('leaseBuyer').addEventListener('change',renderLeasing);
+$('dealerScope').addEventListener('change',renderDealers);
+window.addEventListener('focus',()=>{if(view==='base')renderBase()});
+function openAdd(){viewSet('base');$('addPanel').open=true;$('addPanel').scrollIntoView({behavior:'smooth',block:'start'});$('offerUrl').focus({preventScroll:true})}
+for(const b of document.querySelectorAll('[data-go-custom]'))b.addEventListener('click',openAdd);
+document.querySelectorAll('[data-base-filter]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.baseFilter==='new')$('newestBox').open=true;setPref('base',b.dataset.baseFilter)}));
+$('baseSort').addEventListener('change',e=>setPref('sort',e.target.value));
+function portalName(url){const h=new URL(url).hostname.replace(/^(www|m)\./,'');const map={'otomoto.pl':'OTOMOTO','olx.pl':'OLX','autoplac.pl':'Autoplac','allegro.pl':'Allegro','allegrolokalnie.pl':'Allegro Lokalnie','sprzedajemy.pl':'Sprzedajemy','gratka.pl':'Gratka','motogratka.pl':'Gratka','poleasingowe.pl':'Poleasingowe.pl','cararena.pl':'CarArena'};const k=Object.keys(map).find(k=>h===k||h.endsWith('.'+k));return k?map[k]:h}
+// Po dodaniu pokazuje auto na liście: zdejmuje filtr, który by je ukrył, przewija i podświetla kartę.
+function showCar(id){const e=baseAll().find(x=>x.id===id);if(!e)return;if(e.hidden)state.hidden=state.hidden.filter(x=>x!==e.id&&x!==e.seedId);if(!matchesFilter(e,state.prefs.base))state.prefs.base='all';if(state.prefs.model!=='all'&&state.prefs.model!==e.model)state.prefs.model='all';persist();render();const el=[...document.querySelectorAll('[data-car-id]')].find(x=>x.dataset.carId===id);if(el){el.classList.add('flash');el.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>el.classList.remove('flash'),2600)}}
+
+$('customForm').addEventListener('submit',e=>{e.preventDefault();const url=cleanUrl($('offerUrl').value);if(!url)return toast('Wklej poprawny link do ogłoszenia (http lub https).',true);if(!$('offerCargo').checked)return toast('Potwierdź, że to krótki dostawczy furgon.',true);const published=$('offerPublished').value?new Date($('offerPublished').value):null;if(published&&(!Number.isFinite(published.getTime())||published.getTime()>Date.now()+60000))return toast('Data publikacji nie może być z przyszłości.',true);
+ const like=e.submitter?.value==='like';
+ // Link, który już jest w bazie (także auto ze skanu): nie tworzymy duplikatu, tylko pokazujemy auto.
+ const dup=baseAll().find(x=>urlsOf(x).includes(url));
+ if(dup){if(like&&!entryFav(dup))toggleLike(dup);persist();$('customForm').reset();showCar(dup.id);return toast(`To auto już jest w bazie${dup.hidden?' (było ukryte — przywrócono)':''}: ${dup.title}${like?' — polubione ❤️':''}`)}
+ const target=$('mergeOffer').value?baseAll().find(x=>x.id===$('mergeOffer').value):null;
+ const newSource={url,portal:portalName(url)};let id;
+ if(target){const existing=materialize(target);const links=sourceLinks(existing);links.push(newSource);existing.links=links;existing.url=links[0].url;existing.portal=links[0].portal;if(!existing.price&&$('offerPrice').value)existing.price=num($('offerPrice').value,0,1000000);if(!existing.year&&$('offerYear').value)existing.year=num($('offerYear').value,1980,2035);if(!existing.town&&$('offerTown').value.trim())existing.town=str($('offerTown').value,100);if(published)existing.listingPublishedAt=published.toISOString();if($('offerAccidentFree').checked)existing.accidentFree=true;if($('offerNote').value.trim())existing.note=str([existing.note,$('offerNote').value.trim()].filter(Boolean).join(' | '),600);if(like&&!entryFav(target))state.favorites.push(existing.id);id=existing.id;toast('Dołączono kolejny portal do auta w bazie.'+(like?' Polubione ❤️':''))}
+ else{const model=$('offerModel').value,year=$('offerYear').value.trim(),town=$('offerTown').value.trim();const title=$('offerTitle').value.trim()||`${modelFor(model).name}${year?' '+year:''}${town?' — '+town:''}`;const entry={id:'o:'+Date.now()+':'+Math.random().toString(36).slice(2,8),type:'offer',origin:'user',title,model,modelName:modelFor(model).name,url,portal:newSource.portal,links:[newSource],price:$('offerPrice').value.trim(),year,town,note:$('offerNote').value.trim(),listingPublishedAt:published?published.toISOString():null,accidentFree:$('offerAccidentFree').checked,created:new Date().toISOString()};const norm=normalizeOffer(entry);state.offers.push(norm);if(like)state.favorites.push(norm.id);id=norm.id;toast((like?'Dodano do bazy i polubiono ❤️':'Dodano auto do bazy.')+(inBudget(norm.price)?'':' Uwaga: cena poza budżetem 28–33 tys. zł.'))}
+ persist();$('customForm').reset();showCar(id)});
+$('whatsAll').addEventListener('click',e=>{const parts=waParts();if(!parts.length){e.preventDefault();toast('Najpierw polub konkretne auto.',true);return}if(parts.length>1){partIndex=(partIndex+1)%parts.length;setTimeout(updateShareAll,80)}txt('appStatus','Otworzono WhatsApp. Sprawdź wiadomość i naciśnij Wyślij — samo otwarcie nie wysyła.')});
+$('copyFavs').addEventListener('click',()=>{const items=realFavs();if(!items.length)return toast('Brak polubionych aut.',true);copyText(items.map((x,i)=>formatCar(x,i+1)).join('\n\n'))});
+// ===== Pasek „Zaznaczone” =====
+$('selFavs').addEventListener('click',()=>{const favs=realFavs();if(!favs.length)return toast('Najpierw polub auta (♡ Polub) — potem zaznaczysz je tutaj jednym kliknięciem.',true);state.selected=favs.map(e=>e.id);selPart=0;persist();render();toast(`Zaznaczono polubione: ${favs.length} ${autWord(favs.length)}. Na dole: WhatsApp i trasa.`)});
+$('selVisible').addEventListener('click',()=>{const list=lastShown;if(!list.length)return;const all=list.every(isSel);list.forEach(e=>setSel(e,!all));selPart=0;persist();render();toast(all?`Odznaczono ${list.length} ${autWord(list.length)}.`:`Zaznaczono ${list.length} ${autWord(list.length)}. Na dole: WhatsApp i trasa.`)});
+$('selWhats').addEventListener('click',e=>{const parts=selParts();if(!parts.length){e.preventDefault();return toast('Najpierw zaznacz auta.',true)}if(parts.length>1){const now=selPart+1;selPart=(selPart+1)%parts.length;setTimeout(updateSelBar,80);toast(`Otwarto część ${now} z ${parts.length}. Po wysłaniu wróć tu i kliknij ponownie po kolejną.`)}txt('appStatus','Otworzono WhatsApp — wybierz osobę lub grupę i naciśnij Wyślij. Samo otwarcie niczego nie wysyła.')});
+$('selMap').addEventListener('click',e=>{const r=routeFor(selItems());if(!r.url){e.preventDefault();toast('Zaznaczone auta nie mają miejscowości (np. aukcje poleasingowe) — nie da się wyznaczyć trasy.',true)}else if(r.cut.length)toast(`Mapy Google przyjmują do ${r.stops.length} przystanków w jednym linku. Poza trasą: ${r.cut.map(s=>s.label).join(', ')} — odznacz część aut albo wyznacz drugą trasę.`)});
+$('selCopy').addEventListener('click',()=>{const t=selParts(Infinity)[0];if(!t)return toast('Najpierw zaznacz auta.',true);const r=routeFor(selItems());copyText(t+(r.url?'\n\nTrasa w Mapach Google: '+r.url:''))});
+$('selClear').addEventListener('click',()=>{state.selected=[];selPart=0;if(state.prefs.base==='sel')state.prefs.base='all';persist();render();$('selVisible').focus({preventScroll:true});toast('Odznaczono wszystkie auta.')});
+$('selShow').addEventListener('click',()=>{setPref('base',state.prefs.base==='sel'?'all':'sel');document.querySelector('.baseBar').scrollIntoView({behavior:'smooth',block:'start'})});
+$('selMore').addEventListener('click',()=>{const s=$('selSettings'),open=s.classList.contains('hidden');s.classList.toggle('hidden',!open);$('selMore').setAttribute('aria-expanded',String(open));fitSelPad();if(open)$('routeStart').focus({preventScroll:true})});
+$('routeStart').addEventListener('input',e=>{state.prefs.routeStart=str(e.target.value,80);persist();updateSelBar()});
+$('routeBack').addEventListener('change',e=>{state.prefs.routeBack=e.target.checked;persist();updateSelBar()});
+if('ResizeObserver' in window)new ResizeObserver(fitSelPad).observe($('selBar'));window.addEventListener('resize',fitSelPad);
+$('downloadBackup').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({...state,version:4,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const u=URL.createObjectURL(blob),a=anchor(u,'Pobierz');a.download='AutoRadar-kopia-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);toast('Pobrano kopię samochodów i polubień.')});
+$('importBackup').addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{if(file.size>2_000_000)throw Error('plik jest zbyt duży (maks. 2 MB)');const parsed=JSON.parse(await file.text());if(!Array.isArray(parsed.offers)||!Array.isArray(parsed.favorites))throw Error('nieprawidłowy plik JSON');const loaded=sanitizeState(parsed);if(!confirm(`Zastąpić dotychczasową listę? Wczytanych zostanie ${loaded.offers.length} poprawnych aut i ${loaded.favorites.length} polubień.`))return;state=loaded;partIndex=0;selPart=0;persist();render();toast('Przywrócono zapisane samochody.')}catch(ex){toast('Błąd importu: '+ex.message,true)}finally{e.target.value=''}});
+$('clearData').addEventListener('click',()=>{if(!confirm('Usunąć auta dodane przez Ciebie, polubienia, notatki, zaznaczenia i ukrycia? Auta ze skanu portali zostaną w bazie.'))return;state=fresh();state.packs=[PACK_ID];partIndex=0;selPart=0;persist();render();toast('Usunięto lokalną pamięć.')});
+$('shareApp').addEventListener('click',async()=>{if(location.protocol==='file:'){toast('Aby udostępnić aplikację, wyślij plik HTML drugiej osobie przez WhatsApp jako dokument.');return}try{if(navigator.share)await navigator.share({title:'AutoRadar',url:location.href});else await copyText(location.href)}catch{}});
+// Odświeżany przy każdym otwarciu pola — inaczej po dłuższym czasie przeglądarka blokuje bieżącą godzinę.
+const setPublishedMax=()=>{$('offerPublished').max=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,16)};setPublishedMax();$('offerPublished').addEventListener('focus',setPublishedMax);
+const packAdded=applyPack();
+render();viewSet('base');if(state.prefs.base==='new')$('newestBox').open=true;
+if(packAdded)toast(`📦 Dodano Twoją paczkę z 12.11: ${packAdded} ${autWord(packAdded)} w polubionych (6 nowych w bazie, 5 już było). Pokaże je filtr „❤️ Polubione”.`);
+})();
+</script></body></html>
